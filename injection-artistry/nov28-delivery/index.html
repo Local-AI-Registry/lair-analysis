@@ -253,43 +253,65 @@ footer a,section a{color:var(--blue)}
 <section class="alt" id="audit-prompt"><div class="wrap">
 <p class="eyebrow">Next step · All accounts</p>
 <h2>Run this audit on every account</h2>
-<p class="sub">This is the prompt behind this review, as a template. Fill in the brackets and run it in Claude for each account below. Send each report to Steve as it is finished, with its fix list and due dates.</p>
+<p class="sub">This is the audit behind this review, written as a prompt. The only thing to fill in is the client's website. It finds the business, the agreed keywords and our past reports on its own, so run it in Claude with Gmail, Slack, Google Drive, DataForSEO and the browser connected. Send each report to Steve when it's done, with its fix list and due dates.</p>
 <div style="display:flex;gap:10px;align-items:center;margin:0 0 10px"><button id="copyBtn" type="button" style="font:700 14px 'Bricolage Grotesque';background:var(--blue);color:#fff;border:0;border-radius:999px;padding:12px 20px;cursor:pointer">Copy prompt</button><span id="copyMsg" class="small"></span></div>
-<pre id="promptText" style="border-left-color:var(--blue);max-height:520px;overflow:auto;font-size:13.5px">Run a full SEO and AEO deep audit of {{BUSINESS NAME}} ({{DOMAIN}}), a {{BUSINESS TYPE}} in {{CITY, STATE}}. I am the account manager. Treat this as a check on our own work, not a sales audit.
+<pre id="promptText" style="border-left-color:var(--blue);max-height:520px;overflow:auto;font-size:13.5px">Run a full SEO and AEO deep audit of {{DOMAIN}}. This is a check on our own work for an existing Local AI Registry client, not a sales audit. The domain is the only input. Find everything else yourself, and show where each fact came from.
 
-Inputs:
-- Revenue keywords agreed with the client: {{KEYWORD 1}}, {{KEYWORD 2}}, {{KEYWORD 3}}, {{KEYWORD 4}}, {{KEYWORD 5}}
-- Our previous audit and fix plan (link): {{LINK}}
-- Everything we reported to the client as published or fixed (links to reports or emails): {{LINKS}}
-- Google Business Profile name and address on file: {{NAME, ADDRESS}}
-- Main provider or owner and credentials: {{NAME, CREDENTIAL}}
+Step 1. Work out who the client is
+- Read the website, Google Business Profile, Yelp and the main directories. Record the exact business name, address, phone, hours, categories, owner or lead provider, their credentials, and every staff member named on the site.
+- Search our Gmail, Slack (the client&#x27;s channel) and Google Drive for this client. Find: the revenue keywords agreed with the client, our previous audit and fix plan with its due dates, and every report or email where we told the client something was published or fixed.
+- If no keywords were agreed, derive them: the Google Business Profile categories plus &quot;{service} {city}&quot; for the main services, and the keywords the site already ranks for. Say which you used and why.
 
-Rules:
-1. Check every finding live in a real browser, past cookie banners, age gates and popups. Take a screenshot of anything broken or embarrassing as proof.
+Step 2. Search Console and alerts
+- Find every Search Console alert in our inbox for this domain from the last 90 days. For each one, find the exact page and the exact code that caused it.
+
+Step 3. Our previous plan and claims
+- For every item in the previous fix plan: due date, status today (done, partial, open, worse) and proof.
+- For everything we told the client was published or fixed: confirm it is live, returns 200, and matches what we said.
+
+Step 4. Full crawl
+- Every URL in the sitemap: status, redirects, canonical, title and description length, H1, word count, image weight, missing alt text, noindex.
+- Pages in the sitemap that should not be (thank-you, gallery items, test pages, redirected URLs). Redirects that land on a 404. Broken internal links. Leftover placeholder text such as lorem ipsum, including text hidden with CSS.
+- Publish history from the site (for WordPress, the public posts and pages API): what was published or changed, and when.
+
+Step 5. Schema
+- Every JSON-LD block on every page. Flag placeholders, drafting notes, square brackets, empty @id, invalid sameAs links, non-ISO dates, more than one business block, and hours or facts that conflict with the Google Business Profile.
+
+Step 6. Cannibalization and semantic SEO
+- Group every page by topic. For each topic: which page should win, how many pages compete, what was merged or redirected, and whether new posts were added to a topic that is still split.
+- Check that hub pages have real content and that posts link up to their service pages.
+
+Step 7. Entity map
+- Every place that names the business or the lead provider: Google, Yelp, Birdeye, Apple Maps, Bing, Facebook, Instagram, industry directories, license or registry records, and staff members&#x27; own websites.
+- List every fact that disagrees: name, address, phone, hours, credentials, years of experience, social handles. Flag any staff site that takes credit for the business without linking back.
+
+Step 8. AI answers (RAG test)
+- With web search on, ask ChatGPT, Perplexity and Gemini: &quot;best {main service} in {city}&quot; for each revenue keyword, and &quot;who is {lead provider}&quot;.
+- Record who is named, in what position, and which page each AI cites. Note when AI credits the business to the wrong person.
+
+Step 9. BM25 and semantic relevance
+- Pull the text of every content page. Score each revenue keyword against every page with BM25. Does the intended page rank first inside the site? If not, what wins and why (phrase missing from title, H1, first paragraph or body)?
+- Split pages into 100 to 150 word passages and score each keyword against every passage with a BERT or sentence-embedding model. If you cannot load one, use LSA and say so. Flag blog posts that beat the service page.
+
+Step 10. AI retrieval readiness
+- robots.txt access for AI crawlers, llms.txt contents, headings on every page, answer-first paragraphs, facts written as self-contained sentences, dated expert review lines.
+
+Step 11. Rankings, map pack and links
+- Rankings and Google map pack for each revenue keyword. The top 3 map pack competitors and their review counts. Days since the last Google review.
+- Backlinks: referring domains, quality mix, press links.
+
+Rules
+1. Check every finding live in a real browser, past cookie banners, age gates and popups. Take a screenshot of anything broken as proof.
 2. Never report a number you did not pull. No estimates presented as facts.
-3. Before you finish, re-check every claim one more time and correct anything that does not hold. Say what you corrected.
+3. When you finish, re-check every claim one more time against the live site. Correct anything that does not hold, and list what you corrected.
 
-Audit, in this order:
-A. Search Console alerts. Open every alert from the last 90 days and find the exact page and code that caused it.
-B. Our previous fix plan. For every item: due date, status today (done, partial, open, worse) and proof.
-C. Everything we said we published or fixed. Confirm each page is live, returns 200 and matches what we told the client.
-D. Full crawl of every sitemap URL: status, redirects, canonicals, title and description length, H1, word count, missing alt text, image weight, noindex, pages in the sitemap that should not be (thank-you, gallery items, test pages, redirected URLs).
-E. Schema: every JSON-LD block on every page. Flag placeholders, drafting notes, brackets, empty @id, invalid sameAs URLs, non-ISO dates, conflicting hours, and more than one business block.
-F. Cannibalization: group pages by topic. For each topic, which page should win, how many pages compete, and what was merged or redirected. Flag redirects that land on a 404.
-G. Entity map: every place that names the business or provider (Google, Yelp, Birdeye, Apple, Bing, Facebook, Instagram, industry directories, license or registry records, staff websites). List every fact that disagrees: name, address, phone, hours, credentials, years of experience, social handles.
-H. AI answers: run each revenue keyword plus &quot;best {{SERVICE}} in {{CITY}}&quot; and &quot;who is {{PROVIDER}}&quot; in ChatGPT, Perplexity and Gemini with web search on. Record who is named, in what position, and which page each AI cites.
-I. BM25: score every content page against each revenue keyword. Does the intended page rank first inside the site? If not, what wins and why (missing phrase in title, H1, first paragraph or body)?
-J. Semantic relevance (BERT or embeddings): split pages into 100 to 150 word passages and score each keyword against every passage. Which page&#x27;s best passage wins? Flag blog posts that beat the service page.
-K. RAG readiness: robots.txt access for AI crawlers, llms.txt contents, headings on every page, answer-first paragraphs, facts stated in self-contained sentences, dated expert review lines.
-L. Rankings and map pack for each revenue keyword, plus the top 3 map pack competitors and their review counts.
-M. Backlinks: referring domains, quality mix, press and authority links.
-
-Output a report with:
-- Part 1: Previous fixes still not done (from B and C), each with its original due date.
-- Part 2: New issues the previous audit missed, and problems our own recent work introduced.
-- A method check table: semantic SEO, cannibalization, entity stacking, BM25, BERT, RAG. Verdict and evidence for each.
-- A fix list in three batches with dates: this week (anything broken or visible to the client), within two weeks (finish the old plan), within a month (entity and AI work).
-- Screenshots for every broken item.
+Report
+Build it as an HTML report with these sections:
+- Part 1: Fixes from our previous plan still not done, each with its original due date.
+- Part 2: Issues the previous audit missed, and problems our own recent work introduced.
+- Method check: semantic SEO, cannibalization, entity stacking, BM25, BERT, RAG. A verdict and the evidence for each.
+- Fix list in three batches with dates: this week (anything broken or visible to the client), within two weeks (finish the old plan), within a month (entity and AI work).
+- Screenshots for every broken item, and a sources section.
 </pre>
 <h3 style="margin-top:24px">Accounts to audit</h3>
 <p class="small" style="margin:0 0 8px">From Caron's client channels in Slack. Website builds can follow once they launch.</p>
