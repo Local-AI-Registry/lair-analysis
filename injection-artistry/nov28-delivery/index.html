@@ -72,6 +72,7 @@ footer{padding:36px 0 60px;border-top:1px solid var(--line);font-size:14px;color
 footer a,section a{color:var(--blue)}
 .nowrap{white-space:nowrap}
 @media (max-width:640px){.tbl table{min-width:0}.tbl table,.tbl tbody,.tbl tr,.tbl td{display:block;width:100%}.tbl th{display:none}.tbl tr{border-top:1px solid var(--line);padding:10px 0}.tbl tr:first-child{border-top:0}.tbl td{border-top:0;padding:3px 16px}.tbl td:first-child{font-weight:700}}
+.acct{columns:2;column-gap:28px}@media (max-width:640px){.acct{columns:1}}
 </style>
 </head>
 <body>
@@ -87,7 +88,7 @@ footer a,section a{color:var(--blue)}
 <div class="hero"><div class="wrap">
 <p class="eyebrow">Injection Artistry · Caron Cooper</p>
 <h1>September fixes open, new issues found</h1>
-<p class="lede">Two parts, plus a method check. First, the fixes from Caron's own September audit that still are not done. Second, issues our Nov 28 deep audit found that her September audit missed, plus problems introduced since. Every item was re-checked live in a real browser on Nov 28.</p>
+<p class="lede">Two parts, a method check, and the audit prompt to run on every account. First, the fixes from Caron's own September audit that still are not done. Second, issues our Nov 28 deep audit found that her September audit missed, plus problems introduced since. Every item was re-checked live in a real browser on Nov 28.</p>
 <div class="kpis">
 <div class="kpi good"><div class="n">~2/wk</div><div class="l">Pages published since Sep 29. Weekly content is going out.</div></div>
 <div class="kpi bad"><div class="n">4 of 13</div><div class="l">Items from her September fix plan fully done</div></div>
@@ -249,6 +250,56 @@ footer a,section a{color:var(--blue)}
 </div>
 </div></section>
 
+<section class="alt" id="audit-prompt"><div class="wrap">
+<p class="eyebrow">Next step · All accounts</p>
+<h2>Run this audit on every account</h2>
+<p class="sub">This is the prompt behind this review, as a template. Fill in the brackets and run it in Claude for each account below. Send each report to Steve as it is finished, with its fix list and due dates.</p>
+<div style="display:flex;gap:10px;align-items:center;margin:0 0 10px"><button id="copyBtn" type="button" style="font:700 14px 'Bricolage Grotesque';background:var(--blue);color:#fff;border:0;border-radius:999px;padding:12px 20px;cursor:pointer">Copy prompt</button><span id="copyMsg" class="small"></span></div>
+<pre id="promptText" style="border-left-color:var(--blue);max-height:520px;overflow:auto;font-size:13.5px">Run a full SEO and AEO deep audit of {{BUSINESS NAME}} ({{DOMAIN}}), a {{BUSINESS TYPE}} in {{CITY, STATE}}. I am the account manager. Treat this as a check on our own work, not a sales audit.
+
+Inputs:
+- Revenue keywords agreed with the client: {{KEYWORD 1}}, {{KEYWORD 2}}, {{KEYWORD 3}}, {{KEYWORD 4}}, {{KEYWORD 5}}
+- Our previous audit and fix plan (link): {{LINK}}
+- Everything we reported to the client as published or fixed (links to reports or emails): {{LINKS}}
+- Google Business Profile name and address on file: {{NAME, ADDRESS}}
+- Main provider or owner and credentials: {{NAME, CREDENTIAL}}
+
+Rules:
+1. Check every finding live in a real browser, past cookie banners, age gates and popups. Take a screenshot of anything broken or embarrassing as proof.
+2. Never report a number you did not pull. No estimates presented as facts.
+3. Before you finish, re-check every claim one more time and correct anything that does not hold. Say what you corrected.
+
+Audit, in this order:
+A. Search Console alerts. Open every alert from the last 90 days and find the exact page and code that caused it.
+B. Our previous fix plan. For every item: due date, status today (done, partial, open, worse) and proof.
+C. Everything we said we published or fixed. Confirm each page is live, returns 200 and matches what we told the client.
+D. Full crawl of every sitemap URL: status, redirects, canonicals, title and description length, H1, word count, missing alt text, image weight, noindex, pages in the sitemap that should not be (thank-you, gallery items, test pages, redirected URLs).
+E. Schema: every JSON-LD block on every page. Flag placeholders, drafting notes, brackets, empty @id, invalid sameAs URLs, non-ISO dates, conflicting hours, and more than one business block.
+F. Cannibalization: group pages by topic. For each topic, which page should win, how many pages compete, and what was merged or redirected. Flag redirects that land on a 404.
+G. Entity map: every place that names the business or provider (Google, Yelp, Birdeye, Apple, Bing, Facebook, Instagram, industry directories, license or registry records, staff websites). List every fact that disagrees: name, address, phone, hours, credentials, years of experience, social handles.
+H. AI answers: run each revenue keyword plus &quot;best {{SERVICE}} in {{CITY}}&quot; and &quot;who is {{PROVIDER}}&quot; in ChatGPT, Perplexity and Gemini with web search on. Record who is named, in what position, and which page each AI cites.
+I. BM25: score every content page against each revenue keyword. Does the intended page rank first inside the site? If not, what wins and why (missing phrase in title, H1, first paragraph or body)?
+J. Semantic relevance (BERT or embeddings): split pages into 100 to 150 word passages and score each keyword against every passage. Which page&#x27;s best passage wins? Flag blog posts that beat the service page.
+K. RAG readiness: robots.txt access for AI crawlers, llms.txt contents, headings on every page, answer-first paragraphs, facts stated in self-contained sentences, dated expert review lines.
+L. Rankings and map pack for each revenue keyword, plus the top 3 map pack competitors and their review counts.
+M. Backlinks: referring domains, quality mix, press and authority links.
+
+Output a report with:
+- Part 1: Previous fixes still not done (from B and C), each with its original due date.
+- Part 2: New issues the previous audit missed, and problems our own recent work introduced.
+- A method check table: semantic SEO, cannibalization, entity stacking, BM25, BERT, RAG. Verdict and evidence for each.
+- A fix list in three batches with dates: this week (anything broken or visible to the client), within two weeks (finish the old plan), within a month (entity and AI work).
+- Screenshots for every broken item.
+</pre>
+<h3 style="margin-top:24px">Accounts to audit</h3>
+<p class="small" style="margin:0 0 8px">From Caron's client channels in Slack. Website builds can follow once they launch.</p>
+<div class="card"><ul class="acct" style="margin:0"><li>Absolute R Relations</li><li>Atrium Topanga</li><li>Atrium Valley Village</li><li>Bloom Facial Plastic &amp; Aesthetic Surgery</li><li>Collagen Bar</li><li>Commonwealth Eye Surgery (Louisville)</li><li>Comprehensive Eyecare of Central Ohio</li><li>Define Clinic Beaconsfield</li><li>Define Clinic London</li><li>Farmhouse Artisan Market</li><li>Green Mart Dispensary</li><li>Jeff Lisiecki</li><li>Luxe Concierge Aesthetics</li><li>MSR Manufacturing</li><li>NakedHealth Wimbledon</li><li>NutriChem Clinic</li><li>NutriChem Pharmacy</li><li>Qvita Health and Wellness</li><li>R.Ve Aesthetics</li><li>RMS Dumpsters</li><li>Savage Serenity Spa</li><li>The Grove Las Vegas</li><li>The Grove Pahrump</li></ul></div>
+</div></section>
+<script>
+(function(){var b=document.getElementById('copyBtn'),m=document.getElementById('copyMsg'),t=document.getElementById('promptText');
+b.addEventListener('click',function(){var txt=t.innerText;try{navigator.clipboard.writeText(txt).then(function(){m.textContent='Copied.'},function(){sel()})}catch(e){sel()}});
+function sel(){var r=document.createRange();r.selectNodeContents(t);var s=window.getSelection();s.removeAllRanges();s.addRange(r);m.textContent='Selected. Press Copy on your device.'}})();
+</script>
 <footer><div class="wrap">
 <p><strong>Sources and method.</strong> Caron's Technical Site Audit (Sep 2026) and Month 1, Months 2 to 3 and weekly review emails to Naomi; #client-caron-tier4-injection-artistry Slack updates; WordPress publish and modified dates from the site's public API; live status, redirect and code checks on every URL named here, in a real browser, Nov 28, 2026, 1:00 to 1:45 PM PT, then re-checked line by line. AI Score figures come from LAIR's own reports to Naomi.</p>
 <p>AI is evolving every day, and Local AI Registry's dedicated local AI research team is always figuring out the best approach.</p>
