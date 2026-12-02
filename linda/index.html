@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ambassador Program for Linda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, private, elegant; a note from a trusted partner to a spa owner
+   IDEA: the spa's own printed menu card, deep green and gold on white
+   PICTURE: the money map: one ticket splitting into shares, treatments flowing whole to Linda
+   COLOUR and TYPE: deep spa green field, white paper, gold accent; Cormorant Garamond + Jost
+   LAYOUT: green hero band with the money map, then calm sections, live calculator near the end */
+:root{color-scheme:light;
+--bg:light-dark(#ffffff,#0f1a15);--paper:light-dark(#f6f7f5,#16241d);--ink:light-dark(#18231d,#eef2ee);
+--soft:light-dark(#55635a,#a9b8ae);--green:#1f3a2e;--green2:light-dark(#2c5242,#2c5242);--gold:#b8975a;--line:light-dark(#dfe5e0,#2a3b32)}
+:root[data-theme]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(36px,5vw,52px)}h2{font-size:clamp(28px,3.4vw,38px)}h3{font-size:22px}
+p{text-wrap:pretty;margin:0 0 1em;max-width:68ch}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:var(--green);color:#f3f1ea}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero p{color:#d9dfd6;font-size:17px}
+.kicker{color:var(--gold);font-weight:500;margin-bottom:.6em}
+.flowhead{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;font-size:13px;color:#cfdad3;margin-bottom:8px}.flow{width:100%;height:auto;display:block}
+.map{background:#24453a;border:1px solid #3a6253;border-radius:18px;padding:22px}
+.ticket{background:#f3f1ea;color:#1f3a2e;border-radius:12px;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;font-weight:600}
+.ticket small{font-weight:400;color:#55635a;display:block}
+.split{display:grid;gap:10px;margin:14px 0 18px}
+.row{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;align-items:center;font-size:15px}
+.bar{height:34px;border-radius:8px;display:flex;align-items:center;padding:0 12px;color:#fff;white-space:nowrap;font-size:14px}
+.pct{color:var(--gold);font-weight:600;text-align:right}
+.whole{border-top:1px dashed #4f7a69;padding-top:16px;display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;align-items:center}
+.whole .bar{background:var(--gold);color:#1f3a2e;font-weight:600}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:8px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card b{display:block;font-family:"Cormorant Garamond",serif;font-size:24px;margin-bottom:6px;color:var(--ink)}
+.letter{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,3vw,36px);max-width:760px;position:relative}
+.letter p{max-width:none}
+.letter .fine{font-size:13px;color:var(--soft);font-style:italic;margin-top:1.4em}
+.copy{position:absolute;top:14px;right:14px;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 14px Jost,sans-serif;cursor:pointer}
+.copy:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.step{color:var(--gold);font-weight:600;margin-bottom:.3em}
+table{border-collapse:collapse;width:100%;max-width:860px;background:var(--paper);border-radius:14px;overflow:hidden}
+th,td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--green);color:#f3f1ea;font-weight:500}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.inputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{font-size:14px;color:var(--soft);display:block}
+input{width:100%;font:16px Jost,sans-serif;padding:10px 12px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin-top:4px}
+.result{background:var(--green);color:#f3f1ea;border-radius:18px;padding:clamp(20px,3vw,32px)}
+.big{font-family:"Cormorant Garamond",serif;font-size:clamp(44px,6vw,64px);line-height:1;color:var(--gold);margin:.1em 0 .2em}
+.lines{display:grid;gap:8px;margin-top:18px;border-top:1px solid #3a6253;padding-top:16px}
+.lines div{display:flex;justify-content:space-between;gap:12px}
+.lines span:last-child{white-space:nowrap;font-weight:600}
+.note{font-size:13px;color:var(--soft)}
+.fee{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.fee .card strong{font-family:"Cormorant Garamond",serif;font-size:40px;color:var(--gold);display:block;line-height:1}
+.alt{background:var(--paper)}
+@media(max-width:860px){.hero .wrap,.calc{grid-template-columns:minmax(0,1fr)}.trio,.fee{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.inputs{grid-template-columns:minmax(0,1fr)}.copy{position:static;margin-bottom:12px}th,td{padding:10px 12px;font-size:14px}}
+@media(prefers-reduced-motion:no-preference){.bar{transition:width .5s ease}}
+</style>
+</head>
+<body>
+
+<section class="band hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker">For Linda, from Steve</div>
+      <h1>Ambassadors for soul&amp;beautyMEDx, done right</h1>
+      <p>Your best clients host private nights for their friends and share in the event ticket sales. You keep every dollar of treatment revenue, and the program stays within California's rules.</p>
+    </div>
+    <div class="map" aria-label="Where the money goes">
+      <div class="flowhead"><span>Who pays</span><span>What for</span><span>Who gets it</span></div>
+      <svg class="flow" viewBox="0 0 540 410" role="img" aria-label="Catherine pays Steve $20 a month in dues. Friends pay for experience tickets: 90% to Linda, 5% to Steve, 5% to Catherine. All treatments from Catherine and her friends go 100% to Linda.">
+        <g fill="none" stroke-linecap="round">
+          <path d="M140 92 C172 92 168 50 200 50" stroke="#9fc0b1" stroke-width="4"/>
+          <path d="M140 112 C172 112 168 352 200 352" stroke="#b8975a" stroke-width="8" opacity=".9"/>
+          <path d="M140 312 C172 312 168 200 200 200" stroke="#9fc0b1" stroke-width="12" opacity=".85"/>
+          <path d="M140 330 C172 330 168 368 200 368" stroke="#b8975a" stroke-width="12" opacity=".9"/>
+          <path d="M340 50 C370 50 370 38 400 38" stroke="#9fc0b1" stroke-width="4"/>
+          <path d="M340 186 C372 186 368 62 400 62" stroke="#9fc0b1" stroke-width="3"/>
+          <path d="M340 200 C370 200 370 200 400 200" stroke="#9fc0b1" stroke-width="3"/>
+          <path d="M340 214 C372 214 368 326 400 326" stroke="#9fc0b1" stroke-width="14" opacity=".85"/>
+          <path d="M340 360 C370 360 370 366 400 366" stroke="#b8975a" stroke-width="20" opacity=".9"/>
+        </g>
+        <g font-family="Jost,system-ui,sans-serif" text-anchor="middle">
+          <rect x="0" y="70" width="140" height="64" rx="12" fill="#f3f1ea"/>
+          <text x="70" y="108" font-size="17" font-weight="600" fill="#1f3a2e">Catherine</text>
+          <rect x="0" y="290" width="140" height="64" rx="12" fill="#f3f1ea"/>
+          <text x="70" y="328" font-size="17" font-weight="600" fill="#1f3a2e">Her friends</text>
+          <rect x="200" y="20" width="140" height="60" rx="12" fill="#2f5a49" stroke="#4f7a69"/>
+          <text x="270" y="46" font-size="15" font-weight="600" fill="#f3f1ea">Dues</text>
+          <text x="270" y="66" font-size="14" fill="#cfdad3">$20 a month</text>
+          <rect x="200" y="170" width="140" height="60" rx="12" fill="#2f5a49" stroke="#4f7a69"/>
+          <text x="270" y="196" font-size="15" font-weight="600" fill="#f3f1ea">Experience</text>
+          <text x="270" y="216" font-size="15" font-weight="600" fill="#f3f1ea">tickets</text>
+          <rect x="200" y="330" width="140" height="60" rx="12" fill="#2f5a49" stroke="#b8975a"/>
+          <text x="270" y="356" font-size="15" font-weight="600" fill="#f3f1ea">Treatments and</text>
+          <text x="270" y="376" font-size="15" font-weight="600" fill="#f3f1ea">in-person sales</text>
+          <rect x="400" y="10" width="140" height="80" rx="12" fill="#f3f1ea"/>
+          <text x="470" y="38" font-size="17" font-weight="600" fill="#1f3a2e">Steve</text>
+          <text x="470" y="58" font-size="13" fill="#55635a">$20 dues</text>
+          <text x="470" y="76" font-size="13" fill="#55635a">5% of tickets</text>
+          <rect x="400" y="166" width="140" height="68" rx="12" fill="#f3f1ea"/>
+          <text x="470" y="195" font-size="17" font-weight="600" fill="#1f3a2e">Catherine</text>
+          <text x="470" y="217" font-size="13" fill="#55635a">5% of tickets</text>
+          <rect x="400" y="296" width="140" height="104" rx="12" fill="#b8975a"/>
+          <text x="470" y="330" font-size="18" font-weight="600" fill="#1f3a2e">Linda</text>
+          <text x="470" y="354" font-size="13" fill="#1f3a2e">90% of tickets</text>
+          <text x="470" y="374" font-size="13" fill="#1f3a2e">100% of treatments</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Why it's set up this way</h2>
+    <div class="trio">
+      <div class="card"><b>The idea</b>Give your best clients a revenue share as Ambassadors. They host nights for their friends and earn when those nights happen.</div>
+      <div class="card"><b>The problem</b>California's referral laws don't allow a med spa to pay anyone for bringing in patients, even a friend or a loyal client. A cut of treatment revenue would count as that.</div>
+      <div class="card"><b>The fix</b>A separate company sells the event tickets and pays Ambassadors from ticket sales only. You never pay Ambassadors and never share treatment revenue.</div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <div class="step">Step 1</div>
+    <h2>We mail this letter for you</h2>
+    <p>Send us the names of the clients you'd like as Ambassadors. We handwrite the letter in your name and mail it to them.</p>
+    <div class="letter" id="l1">
+      <button class="copy" data-copy="l1">Copy letter</button>
+      <p>Dear Catherine,</p>
+      <p>I'm starting something small and private at soul&amp;beautyMEDx, and you're one of the people I most wanted to ask. I'd love for you to be one of our Ambassadors.</p>
+      <p>Ambassadors host experiences you can't book anywhere else: a girls' night at the spa after hours, a birthday celebration, a champagne afternoon with me and my team, a first look at what's new before anyone else hears about it. The kind of access usually saved for my closest friends.</p>
+      <p>You'd have my personal number, a seat at the table when we plan what's next, and as many experiences as you can dream up for you and the people you love. Your friends who come get 5% off with us, and you earn a 5% revenue share on ticket sales from every experience you host.</p>
+      <p>If you're interested, text me at (your number) with your name and email. My partner Steve will walk you through everything and handle the rest.</p>
+      <p>I hope you'll say yes.</p>
+      <p>With love,<br>Linda Rank<br>Founder, soul&amp;beautyMEDx</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="step">Step 2</div>
+    <h2>When she texts you, I email this</h2>
+    <p>You just forward me her name and email. I cover the details, the rules and the membership.</p>
+    <div class="letter" id="l2">
+      <button class="copy" data-copy="l2">Copy email</button>
+      <p><strong>Subject:</strong> Welcome to the Ambassadors</p>
+      <p>Hi Catherine,</p>
+      <p>Linda passed me your name, and I'm so excited you're in!</p>
+      <p>I'm Steve Lee, and I help Linda run the Ambassador program. Here's how it works.</p>
+      <p><strong>You host, we handle the rest.</strong> Pick a date and invite your friends. Our concierge plans every experience with you.</p>
+      <p><strong>You earn 5% of ticket sales</strong> from every experience you host, and your friends get 5% off at soul&amp;beautyMEDx.</p>
+      <p><strong>Why it runs through me:</strong> California law doesn't allow a med spa to pay anyone for bringing in patients, not even a friend. So Linda can't pay you, and your share can never come from treatments. My company sells the event tickets and pays you from ticket sales only. Any treatment is always optional and booked directly with Linda.</p>
+      <p><strong>The only ask is $20 a month.</strong> It covers your agreement, payment processing and payouts, and makes everything official.</p>
+      <p>Can I grab 15 minutes this week to pick your first date?</p>
+      <p>Steve<br>347-292-9294</p>
+      <p class="fine">Revenue share is paid by Steve's company from event ticket sales only, never from medical services, and is not guaranteed. Ambassador status does not confer ownership.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2>How a hosted visit works</h2>
+    <p>Casual and small: an Ambassador brings a few friends in. Each guest buys a ticket for the visit, and anyone who wants a treatment books it with you separately.</p>
+    <table>
+      <thead><tr><th>Inside the ticket</th><th>Outside the ticket: yours</th></tr></thead>
+      <tbody>
+        <tr><td>Skincare and product samples</td><td>Any Botox or treatment</td></tr>
+        <tr><td>Live demo and Q&amp;A with you and your injectors</td><td>Free consult, booked at your front desk</td></tr>
+        <tr><td>A relaxed visit with friends, a drink, samples to take home</td><td>Your attendee-only price</td></tr>
+        <tr><td>Meet the founder</td><td>Paid to you directly, 100% yours</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>What a month could look like</h2>
+    <p>Change the numbers to yours. The sample figures below are placeholders, not a forecast.</p>
+    <div class="calc">
+      <form class="inputs" id="f">
+        <label>Experiences per month<input id="ev" type="number" min="0" value="4"></label>
+        <label>Guests per experience<input id="gu" type="number" min="0" value="6"></label>
+        <label>Ticket price ($)<input id="tp" type="number" min="0" value="50"></label>
+        <label>Guests who book a treatment (%)<input id="bk" type="number" min="0" max="100" value="30"></label>
+        <label>Average treatment spend ($)<input id="sp" type="number" min="0" value="400"></label>
+      </form>
+      <div class="result" aria-live="polite">
+        <div>Your total for the month</div>
+        <div class="big" id="tot">$0</div>
+        <div class="note" style="color:#c9d3cc">Your 90% of ticket sales plus every treatment and in-person sale</div>
+        <div class="lines" id="lines"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2>What I take, and what you keep</h2>
+    <div class="fee">
+      <div class="card"><strong>$20</strong><b>Ambassador membership</b>Paid monthly by each Ambassador to me. It covers the agreement, payment processing and payouts. It's there to cover fees, not for profit.</div>
+      <div class="card"><strong>5%</strong><b>Of ticket sales, for my time</b>Running the program: recruiting help, concierge planning, check-in, payouts and the paperwork.</div>
+      <div class="card"><strong>100%</strong><b>Everything in person is yours</b>Every treatment, upgrade, product and package sold at your spa. I never take a cut of it, and neither do Ambassadors.</div>
+    </div>
+    <p class="note" style="margin-top:24px">Before launch, have a California healthcare attorney review the letter, the email and the Ambassador agreement.</p>
+  </div>
+</section>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const fmt=n=>(n<0?'-$':'$')+Math.abs(Math.round(n)).toLocaleString('en-US');
+const calc=()=>{
+  const v=k=>Math.max(0,parseFloat($(k).value)||0);
+  const ev=v('ev'),gu=v('gu'),tp=v('tp'),bk=Math.min(100,v('bk')),sp=v('sp');
+  const tickets=ev*gu*tp, amb=tickets*.05, steve=tickets*.05, host=tickets*.9;
+  const treat=ev*gu*(bk/100)*sp;
+  const yours=treat+host;
+  $('tot').textContent=fmt(yours);
+  const rows=[
+    ['Ticket sales',fmt(tickets)],
+    ['Ambassador share (5%)',fmt(amb)],
+    ["Steve's share (5%)",fmt(steve)],
+    ['Your ticket share (90%)',fmt(host)],
+    ['Treatments booked',String(Math.round(ev*gu*bk/100))],
+    ['Treatment revenue, 100% yours',fmt(treat)]
+  ];
+  $('lines').innerHTML=rows.map(r=>'<div><span>'+r[0]+'</span><span>'+r[1]+'</span></div>').join('');
+};
+$('f').addEventListener('input',calc);
+$('f').addEventListener('submit',e=>e.preventDefault());
+calc();
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{
+  const box=$(b.dataset.copy);const t=[...box.querySelectorAll('p')].map(p=>p.innerText).join('\n\n');
+  try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch(e){b.textContent='Select and copy'}
+  setTimeout(()=>{b.textContent=b.dataset.copy==='l1'?'Copy letter':'Copy email'},1800);
+}));
+}
+</script>
+</body>
+</html>
