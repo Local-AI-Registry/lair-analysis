@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Name Question and Your Website | Dr. Dugar | Local AI Registry</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Cormorant:ital,wght@1,500&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Scarless Nose Dec 7 name + site review. Based on proposals/luxe.
+   VOICE: Steve writing to a provider he respects. Calm, certain, on her side.
+   IDEA: the patient who left for the cheaper deal, told in the product's own UI language.
+   PICTURE: product-style mockups that move: an AI answer, a patient chart, a quote, AI's sources, a contract strip, traffic lines.
+   COLOUR and TYPE: localairegistry.com system. White ground, Paper panel, Registry Blue, Ink, Coral for one thing at a time. Hanken 400 two-tone headlines, Bricolage eyebrows and numerals, Cormorant for one statement.
+   LAYOUT: centered headings, one picture per idea, hairline rules between sections, Ink close. Light mode only. */
+:root{--paper:#F4F1EA;--paper2:#ECE6D6;--sand:#E4DCCB;--ink:#0B1A2E;--body:#46526A;--mute:#5a6474;--soft:#8C94A3;--blue:#1F4FE0;--blue2:#163BAF;--blueT:#E7EDFC;--coral:#FF5A3C;--coralT:#FFE9E4;--green:#2F9E6E;--line:rgba(11,26,46,.1);--shadow:0 1px 1px rgba(11,26,46,.04),0 8px 28px rgba(11,26,46,.10);--head:"Bricolage Grotesque",system-ui,sans-serif;--text:"Hanken Grotesk",system-ui,sans-serif;--disp:"Cormorant",Georgia,serif;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--mute);font:17px/1.5 var(--text);overflow-x:clip}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:var(--text);font-weight:400;letter-spacing:-.025em;color:var(--ink);text-wrap:balance}
+h1{font-size:clamp(40px,6vw,64px);line-height:1.08}
+h2{font-size:clamp(32px,4vw,46px);line-height:1.14}
+.g{color:var(--soft)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.t{text-align:center;max-width:760px;margin:0 auto}
+.sub{font-size:clamp(17px,1.6vw,19px);line-height:1.6;color:var(--mute);max-width:34em;margin:18px auto 0;text-wrap:pretty}
+.eye{display:inline-flex;align-items:center;gap:10px;font:700 12px/1.2 var(--head);letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:18px}
+.eye::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 4px rgba(255,90,60,.16)}
+.sec{padding:clamp(72px,9vw,128px) 0}
+.rule{border-top:1px solid var(--line)}
+.panel{background:var(--paper);border-radius:28px;margin:0 clamp(8px,1.5vw,20px)}
+.fig{max-width:620px;margin:44px auto 0}
+.note{font-size:13px;color:var(--soft);text-align:center;margin-top:14px}
+
+/* top */
+.bar{background:var(--ink);color:#fff;text-align:center;font-size:13px;padding:9px 12px}
+.bar b{font:700 10px/1 var(--head);letter-spacing:.14em;background:var(--blue);border-radius:6px;padding:4px 7px;margin-right:8px;vertical-align:1px}
+.nav{display:flex;align-items:center;justify-content:space-between;max-width:1080px;margin:0 auto;padding:14px 20px}
+.logo{display:flex;align-items:center;gap:8px;font:700 17px/1 var(--head);color:var(--ink);letter-spacing:-.01em}
+.logo svg{width:22px;height:22px}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 6px;font-size:13.5px;color:var(--ink);background:#fff}
+.pill i{width:20px;height:20px;border-radius:50%;background:var(--blue);display:grid;place-items:center}
+.pill i svg{width:11px;height:11px}
+
+/* mock window */
+.mock{background:#fff;border-radius:20px;box-shadow:var(--shadow);border:1px solid var(--line);overflow:hidden;text-align:left}
+.mhead{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line);font:600 12.5px/1 var(--text);color:var(--mute)}
+.mhead .dots{display:flex;gap:5px;margin-right:6px}.mhead .dots i{width:9px;height:9px;border-radius:50%;background:#E3E6EC}
+.mhead .tag{margin-left:auto;white-space:nowrap;font:700 10.5px/1 var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.mbody{padding:20px}
+.ask{margin-left:auto;max-width:82%;width:max-content;background:var(--blue);color:#fff;border-radius:18px 18px 4px 18px;padding:11px 16px;font-size:15.5px}
+.ans{margin-top:16px;display:flex;gap:12px}
+.ans .sp{flex:none;width:30px;height:30px;border-radius:50%;background:var(--blueT);display:grid;place-items:center}
+.ans p{font-size:15.5px;color:var(--body);line-height:1.55}
+.ans p b{color:var(--ink)}
+.rec{margin-top:12px;border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;align-items:center;gap:12px}
+.rec .n{font:700 13px/1 var(--head);color:var(--mute);width:16px}
+.rec .who{flex:1;font-size:15px;color:var(--ink);font-weight:600}
+.rec .who small{display:block;font-weight:400;color:var(--mute);font-size:13px;margin-top:2px}
+.chip{display:inline-flex;align-items:center;gap:6px;font:700 11.5px/1 var(--head);padding:7px 10px;border-radius:9px;white-space:nowrap}
+.chip.you{background:var(--blue);color:#fff}
+.chip.src{background:var(--blueT);color:var(--blue)}
+.rec.top{border-color:rgba(31,79,224,.35);background:#FAFBFF}
+.rec.dim{opacity:.55}
+.caret{display:inline-block;width:2px;height:1em;background:#fff;vertical-align:-2px;margin-left:2px;animation:blink 1s step-end infinite}
+@keyframes blink{50%{opacity:0}}
+
+/* patient chart */
+.chart-row{display:grid;grid-template-columns:70px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 20px;border-top:1px solid var(--line)}
+.chart-row:first-child{border-top:0}
+.chart-row .d{font:700 12px/1.2 var(--head);letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.chart-row .w{font-size:15px;color:var(--ink);line-height:1.4}
+.chart-row .w small{display:block;color:var(--mute);font-size:13.5px}
+.st{font:700 11px/1 var(--head);letter-spacing:.06em;text-transform:uppercase;padding:6px 9px;border-radius:8px;white-space:nowrap}
+.st.ok{background:#E6F4EE;color:var(--green)}
+.st.mid{background:#F1F2F5;color:var(--mute)}
+.st.bad{background:var(--coralT);color:#C2361A}
+.chart-row.fix{background:#FFF8F6}
+.quote{font:italic 500 clamp(30px,4vw,40px)/1.15 var(--disp);color:var(--ink);text-align:center;margin:40px auto 0;max-width:16em;text-wrap:balance}
+.quote span{color:var(--blue)}
+
+/* receipt */
+.line{display:flex;justify-content:space-between;gap:14px;padding:12px 20px;border-top:1px dashed var(--sand);font-size:15px;color:var(--ink)}
+.line:first-child{border-top:0}
+.line span:first-child{flex:1}.line span:last-child{flex:none;color:var(--soft);white-space:nowrap;font-size:14px}
+.total{display:flex;justify-content:space-between;align-items:baseline;padding:16px 20px;background:var(--paper);font-size:15px;color:var(--ink)}
+.total b{font:700 26px/1 var(--head);letter-spacing:-.01em}
+.qbox{margin:22px auto 0;max-width:620px;display:flex;gap:14px;align-items:center;background:var(--ink);color:#fff;border-radius:18px;padding:18px 20px;text-align:left;font-size:17px;line-height:1.45}
+.qbox .q{flex:none;width:40px;height:40px;border-radius:50%;background:var(--coral);display:grid;place-items:center;font:700 20px/1 var(--head)}
+
+/* sources */
+.src-map{position:relative;padding:22px 20px 24px}
+.src-map svg{display:block;width:100%;height:auto}
+.srcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:6px}
+.s{border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center;font-size:13.5px;color:var(--mute);background:#fff}
+.s b{display:block;font:700 14px/1.2 var(--head);color:var(--ink);margin-bottom:3px}
+.s.on{border-color:rgba(31,79,224,.4);background:#FAFBFF}
+.skip{margin-top:12px;display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px dashed var(--sand);border-radius:14px;padding:12px 14px;font-size:14px;color:var(--mute)}
+.skip b{color:var(--ink);font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;max-width:620px;margin:36px auto 0;border-top:1px solid var(--line)}
+.stats div{padding:20px 10px 0;text-align:center}
+.stats b{display:block;font:700 clamp(34px,5vw,46px)/1 var(--head);color:var(--ink);letter-spacing:-.02em}
+.stats b.c{color:var(--coral)}
+.stats span{display:block;font-size:14px;margin-top:8px;line-height:1.4}
+
+/* contract strip */
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;padding:22px 20px 8px}
+.m{height:46px;border-radius:9px;background:var(--blueT);position:relative}
+.m.lock{background:#F1F2F5}
+.m.flag{background:var(--coralT)}
+.mlab{display:flex;justify-content:space-between;padding:4px 20px 0;font:700 11px/1 var(--head);letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 18px;padding:16px 20px 20px;font-size:13.5px}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend i{width:12px;height:12px;border-radius:4px;display:inline-block}
+
+/* cases */
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
+.case{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.case h3{font:700 17px/1.25 var(--head);color:var(--ink)}
+.case .where{font-size:13.5px;margin-top:3px}
+.num{display:flex;align-items:baseline;gap:8px;margin-top:18px;white-space:nowrap}
+.num s{text-decoration:none;font:600 18px/1 var(--head);color:var(--soft)}
+.num i{font-style:normal;color:var(--soft)}
+.num b{font:700 38px/1 var(--head);color:var(--ink);letter-spacing:-.02em}
+.num em{font-style:normal;font:700 12px/1 var(--head);color:#C2361A;background:var(--coralT);border-radius:7px;padding:5px 7px;margin-left:auto}
+.cap{font-size:12.5px;color:var(--soft);margin-top:6px}
+.spark{height:78px;margin:16px 0 14px;position:relative}
+.spark svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.badge{margin-top:auto;display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px}
+.badge i{flex:none;width:18px;height:18px;border-radius:50%;background:var(--blueT);display:grid;place-items:center}
+
+/* her result */
+.win{margin:44px auto 0;max-width:820px;border-radius:24px;background:linear-gradient(135deg,#EEF2FE,#E2E9FC);padding:clamp(22px,4vw,36px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;align-items:center;text-align:left}
+.win .num s{font-size:22px}
+.win .num b{font-size:clamp(56px,8vw,76px)}
+.win p{color:var(--ink);font-size:16px;margin-top:12px;line-height:1.5}
+.bars{display:flex;align-items:flex-end;gap:12px;height:190px}
+.bars div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:8px}
+.bars i{display:block;width:100%;border-radius:10px 10px 4px 4px;background:var(--blue);transform-origin:bottom}
+.bars b{font:700 18px/1 var(--head);color:var(--ink)}
+.bars span{font-size:12.5px;color:var(--mute);white-space:nowrap}
+
+/* checklist */
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:8px 24px;max-width:680px;margin:44px auto 0;text-align:left;box-shadow:var(--shadow)}
+.card li{display:flex;gap:14px;padding:16px 0;border-top:1px solid var(--line);list-style:none}
+.card li:first-child{border-top:0}
+.card ul{margin:0;padding:0}
+.card .ck{flex:none;width:24px;height:24px;border-radius:50%;background:var(--blueT);display:grid;place-items:center;margin-top:1px}
+.card b{display:block;color:var(--ink);font-weight:600;font-size:16.5px}
+.card span{font-size:15px}
+
+/* close */
+.close{background:var(--ink);color:#C9D2E3;text-align:center;padding:clamp(88px,11vw,150px) 0}
+.close h2{color:#fff}.close h2 .g{color:rgba(255,255,255,.55)}
+.close .sub{color:#AEB8CB}
+.guar{max-width:620px;margin:36px auto 0;border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:22px 24px;text-align:left;display:flex;gap:16px;align-items:flex-start}
+.guar .seal{flex:none;width:44px;height:44px;border-radius:50%;background:var(--blue);display:grid;place-items:center}
+.guar p{color:#fff;font-size:17px;line-height:1.5}
+.guar small{display:block;color:#AEB8CB;font-size:14px;margin-top:6px}
+.who2{display:flex;justify-content:center;flex-wrap:wrap;gap:14px 34px;margin-top:40px;text-align:left}
+.who2 div{display:flex;gap:12px;align-items:center}
+.av{flex:none;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.1);color:#fff;font:700 14px/1 var(--head);display:grid;place-items:center}
+.who2 b{color:#fff;display:block;font-size:15px;font-weight:600}
+.who2 span{font-size:13.5px}
+details{max-width:620px;margin:44px auto 0;text-align:left;font-size:13.5px;color:#8E9AB0;border-top:1px solid rgba(255,255,255,.12);padding-top:8px}
+summary{cursor:pointer;color:#C9D2E3;font-weight:600;min-height:44px;display:flex;align-items:center;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-left:auto;font-size:18px}
+details[open] summary::after{content:"\2013"}
+details p{margin:0 0 10px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+
+/* motion */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.js .seq>*{opacity:0;transform:translateY(10px)}
+.js .in .seq>*{animation:up .55s cubic-bezier(.2,.7,.2,1) forwards}
+.js .in .seq>*:nth-child(2){animation-delay:.5s}.js .in .seq>*:nth-child(3){animation-delay:1s}.js .in .seq>*:nth-child(4){animation-delay:1.5s}.js .in .seq>*:nth-child(5){animation-delay:2s}.js .in .seq>*:nth-child(6){animation-delay:2.5s}.js .in .seq>*:nth-child(7){animation-delay:3s}
+@keyframes up{to{opacity:1;transform:none}}
+.js .m{transform:scaleY(.2);opacity:0}
+.js .in .m{animation:mo .4s ease-out forwards}
+@keyframes mo{to{transform:none;opacity:1}}
+.js .bars i{transform:scaleY(0)}
+.js .in .bars i{animation:gy 1s cubic-bezier(.2,.8,.2,1) forwards}
+.js .in .bars div:nth-child(3) i{animation-delay:.25s}.js .in .bars div:nth-child(4) i{animation-delay:.5s}
+@keyframes gy{to{transform:none}}
+.flow{stroke-dasharray:4 7;animation:fl 1.1s linear infinite}
+@keyframes fl{to{stroke-dashoffset:-22}}
+.js .ln{stroke-dasharray:var(--len);stroke-dashoffset:var(--len)}
+.js .in .ln{transition:stroke-dashoffset 1.8s cubic-bezier(.4,0,.2,1);stroke-dashoffset:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv,.js .seq>*,.js .m{opacity:1;transform:none}.js .bars i{transform:none}.js .ln{stroke-dasharray:none;stroke-dashoffset:0}}
+
+@media (max-width:860px){.cases{grid-template-columns:minmax(0,1fr);max-width:520px;margin-left:auto;margin-right:auto}.win{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){
+  .panel{border-radius:20px;margin:0 8px}
+  .s{padding:10px 6px;font-size:12px}.s b{font-size:12.5px}.s svg{width:44px;height:34px}
+  .chart-row{grid-template-columns:minmax(0,1fr) auto;padding:14px 16px}
+  .chart-row .d{grid-column:1/-1;margin-bottom:-6px}
+  .months{gap:3px;padding:18px 14px 6px}.m{height:36px;border-radius:6px}
+  .mlab,.legend{padding-left:14px;padding-right:14px}
+  .bar{font-size:12px}.total{flex-direction:column;align-items:flex-start;gap:8px}.mhead{font-size:12px}.mhead .dots{display:none}.who2{flex-direction:column;align-items:flex-start;max-width:300px;margin-left:auto;margin-right:auto}
+}
+
+/* illustrations */
+.ill{max-width:620px;margin:40px auto 0}
+.ill>svg{display:block;width:100%;height:auto;overflow:visible}
+.it{font:italic 500 21px/1 var(--disp);fill:#46526A}
+.quote{font:italic 500 clamp(28px,3.6vw,38px)/1.2 var(--disp);color:var(--ink);text-align:center;margin:36px auto 0;max-width:18em;text-wrap:balance}
+.quote span{color:var(--blue)}
+@property --a{syntax:'<angle>';inherits:true;initial-value:7deg}
+.beam{--a:7deg;transform:rotate(var(--a));transform-origin:280px 100px;transform-box:view-box}
+.pan{transform-box:view-box;transform:rotate(calc(var(--a)*-1))}
+.pl{transform-origin:150px 100px}.pr{transform-origin:410px 100px}
+.js .in .beam{animation:tip 2.6s cubic-bezier(.45,0,.2,1) .9s both}
+@keyframes tip{0%{--a:-9deg}55%{--a:9deg}75%{--a:6deg}100%{--a:7deg}}
+.js .pile>g{opacity:0;transform:translateY(-30px)}
+.js .in .pile>g{animation:drop .5s cubic-bezier(.3,1.3,.5,1) forwards}
+.js .in .pile>g:nth-child(2){animation-delay:.12s}.js .in .pile>g:nth-child(3){animation-delay:.24s}.js .in .pile>g:nth-child(4){animation-delay:.36s}.js .in .pile>g:nth-child(5){animation-delay:.48s}
+.js .gem{opacity:0;transform:translateY(-30px)}
+.js .in .gem{animation:drop .6s cubic-bezier(.3,1.3,.5,1) .8s forwards}
+@keyframes drop{to{opacity:1;transform:none}}
+.js .dw{stroke-dasharray:1;stroke-dashoffset:1}
+.js .in .dw{animation:draw 1.8s cubic-bezier(.4,0,.2,1) forwards}
+.js .in .sig{animation-delay:.4s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.trip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:860px;margin:44px auto 0}
+.trip figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px 14px 20px;text-align:center}
+.trip figure:last-child{border-color:rgba(255,90,60,.35)}
+.trip svg{display:block;width:100%;max-width:190px;height:auto;margin:0 auto;overflow:visible}
+.trip figcaption{font-size:14.5px;line-height:1.45;margin-top:10px;color:var(--mute)}
+.trip b{display:block;font:700 12px/1.2 var(--head);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin-bottom:6px}
+.js .trip figure{opacity:0;transform:translateY(14px)}
+.js .trip.in figure{animation:up .7s cubic-bezier(.2,.7,.2,1) forwards}
+.js .trip.in figure:nth-child(2){animation-delay:.9s}.js .trip.in figure:nth-child(3){animation-delay:1.8s}
+.swing{transform-origin:150px 36px;transform-box:view-box;animation:sw 3.2s ease-in-out infinite}
+@keyframes sw{50%{transform:rotate(5deg)}}
+.ring{transform-origin:154px 142px;transform-box:view-box;animation:rg 2.4s ease-in-out infinite}
+@keyframes rg{50%{transform:scale(1.08);opacity:.6}}
+.s svg{display:block;width:64px;height:48px;margin:0 auto 8px}
+.skip{display:flex;align-items:center;gap:14px;margin-top:12px;border:1px dashed var(--sand);border-radius:14px;padding:12px 16px;font-size:14px;color:var(--mute);text-align:left;opacity:.85}
+.skip .mi svg{display:block;width:54px;height:40px}
+.skip b{color:var(--mute);font-weight:600}
+.js .tl{opacity:0}
+.js .in .tl{animation:up .35s ease-out forwards}
+.js .lk{opacity:0;transform:translateY(-10px)}
+.js .in .lk{animation:up .5s cubic-bezier(.3,1.3,.5,1) 2.9s forwards}
+.closeart{display:block;width:120px;height:auto;margin:0 auto 26px;overflow:visible}
+@media (max-width:640px){
+  .trip{grid-template-columns:minmax(0,1fr);max-width:420px}
+  .trip figure{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:center;text-align:left;padding:14px}
+  .trip figcaption{margin-top:0}
+  .it{font-size:24px}
+}
+@media (prefers-reduced-motion:reduce){.js .dw{stroke-dashoffset:0}.js .pile>g,.js .gem,.js .trip figure,.js .tl,.js .lk{opacity:1;transform:none}}
+
+.then{max-width:820px;margin:24px auto 0;background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px clamp(18px,3vw,30px);box-shadow:var(--shadow);text-align:left}
+.then h3{font:700 19px/1.25 var(--head);color:var(--ink)}
+.cap2{font-size:13.5px;color:var(--mute);margin-top:4px}
+.then ul{list-style:none;margin:14px 0 0;padding:0}
+.then li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;border-top:1px solid var(--line);font-size:16px;color:var(--ink)}
+.tn{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.tn s{text-decoration:none;font:600 15px/1 var(--head);color:var(--soft);min-width:22px;text-align:right}
+.tn i{font-style:normal;color:var(--soft)}
+.tn b{font:700 15px/1 var(--head);color:#fff;background:var(--blue);border-radius:8px;padding:7px 10px;min-width:42px;text-align:center}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:960px;margin:40px auto 0}
+.tile{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:var(--shadow)}
+.tile b{display:block;font:700 clamp(38px,4.5vw,48px)/1 var(--head);color:var(--ink);letter-spacing:-.02em}
+.tile span{display:block;font-size:15.5px;line-height:1.5;margin-top:10px;color:var(--mute)}
+@media (max-width:760px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{padding:18px}}
+@media (max-width:420px){.then li{font-size:15px}.tile span{font-size:14px}}
+
+.st.ok{background:#E6F4EE;color:var(--green)}
+#trend{display:block;width:100%;height:auto}
+.stats b{white-space:nowrap}
+@media (max-width:560px){.stats b{font-size:26px}.chart-row .w small{font-size:13px}}
+</style>
+</head>
+<body>
+<div class="bar"><b>FOR DR. DUGAR</b>Prepared December 7, 2026 by Local AI&nbsp;Registry</div>
+<div class="nav">
+  <span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 22 21h-6.2L12 13.6 8.2 21H2z" fill="#1F4FE0"/><path d="M12 2l2.7 5.1H9.3z" fill="#FF5A3C"/></svg>Local AI Registry</span>
+</div>
+
+<main>
+<!-- HERO -->
+<section class="sec" style="padding-top:clamp(40px,6vw,80px)">
+  <div class="wrap">
+    <div class="t rv">
+      <span class="pill"><i><svg viewBox="0 0 12 12"><path d="M2.5 6.2l2.2 2.2 4.8-4.9" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i>For Dr. Deepak Dugar and&nbsp;Maddie</span>
+      <h1 style="margin-top:22px"><span class="g">Hey Dr.&nbsp;Dugar.</span> Let's settle the&nbsp;name.</h1>
+      <p class="sub">Studio 3 wants to retire "Beverly Hills Rhinoplasty Center." Part of their idea helps. Part of it is risky. And the name is not the real reason your website&nbsp;slipped.</p>
+    </div>
+    <div class="ill rv">
+      <svg viewBox="0 0 560 270" role="img" aria-label="Three cards about your practice: your Google listing, your website and your directory listings. Google and the directories show one name, the website now shows another, so the lines between them break.">
+        <ellipse cx="280" cy="258" rx="220" ry="10" fill="#ECE6D6"/>
+        <!-- google card -->
+        <g>
+          <rect x="30" y="60" width="150" height="120" rx="14" fill="#fff" stroke="#0B1A2E" stroke-width="1.6"/>
+          <path d="M105 84s-13-12-13-21a13 13 0 0 1 26 0c0 9-13 21-13 21z" fill="#E7EDFC" stroke="#0B1A2E" stroke-width="1.4" transform="translate(0 6)"/>
+          <circle cx="105" cy="69" r="4.5" fill="#1F4FE0"/>
+          <text x="105" y="122" text-anchor="middle" font-family="Bricolage Grotesque,Arial" font-weight="700" font-size="12" fill="#0B1A2E">Google listing</text>
+          <rect x="44" y="134" width="122" height="30" rx="8" fill="#E7EDFC"/>
+          <text x="105" y="147" text-anchor="middle" font-family="Hanken Grotesk,Arial" font-size="9.5" fill="#1F4FE0">Beverly Hills Rhinoplasty</text>
+          <text x="105" y="158" text-anchor="middle" font-family="Hanken Grotesk,Arial" font-size="9.5" fill="#1F4FE0">Center: Deepak Dugar, MD</text>
+        </g>
+        <!-- website card -->
+        <g>
+          <rect x="205" y="40" width="150" height="140" rx="14" fill="#fff" stroke="#0B1A2E" stroke-width="1.6"/>
+          <path d="M205 62H355" stroke="#0B1A2E" stroke-width="1.4"/>
+          <circle cx="218" cy="51" r="2" fill="#8C94A3"/><circle cx="226" cy="51" r="2" fill="#8C94A3"/>
+          <path d="M222 80h56M222 90h80M222 100h66" stroke="#C4CAD4" stroke-width="3" stroke-linecap="round"/>
+          <text x="280" y="122" text-anchor="middle" font-family="Bricolage Grotesque,Arial" font-weight="700" font-size="12" fill="#0B1A2E">Your website</text>
+          <rect x="219" y="134" width="122" height="30" rx="8" fill="#FFE9E4"/>
+          <text x="280" y="153" text-anchor="middle" font-family="Hanken Grotesk,Arial" font-size="10.5" fill="#C2361A">Deepak Dugar, MD</text>
+        </g>
+        <!-- directories card -->
+        <g>
+          <rect x="380" y="60" width="150" height="120" rx="14" fill="#fff" stroke="#0B1A2E" stroke-width="1.6"/>
+          <circle cx="410" cy="80" r="5" fill="#1F4FE0"/><path d="M422 80h80" stroke="#1F4FE0" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="410" cy="96" r="5" fill="#E7EDFC"/><path d="M422 96h64" stroke="#C4CAD4" stroke-width="2.4" stroke-linecap="round"/>
+          <text x="455" y="122" text-anchor="middle" font-family="Bricolage Grotesque,Arial" font-weight="700" font-size="12" fill="#0B1A2E">Yelp and directories</text>
+          <rect x="394" y="134" width="122" height="30" rx="8" fill="#E7EDFC"/>
+          <text x="455" y="147" text-anchor="middle" font-family="Hanken Grotesk,Arial" font-size="9.5" fill="#1F4FE0">Beverly Hills Rhinoplasty</text>
+          <text x="455" y="158" text-anchor="middle" font-family="Hanken Grotesk,Arial" font-size="9.5" fill="#1F4FE0">Center: Deepak Dugar, MD</text>
+        </g>
+        <!-- links -->
+        <path class="dw" pathLength="1" d="M105 180C105 214 455 214 455 180" fill="none" stroke="#1F4FE0" stroke-width="1.8"/>
+        <path class="dw" pathLength="1" d="M180 120H196" fill="none" stroke="#FF5A3C" stroke-width="1.8" stroke-dasharray=".04 .03"/>
+        <path class="dw" pathLength="1" d="M364 120H380" fill="none" stroke="#FF5A3C" stroke-width="1.8" stroke-dasharray=".04 .03"/>
+        <g class="gem"><circle cx="280" cy="22" r="13" fill="#FF5A3C"/><path d="M275 17l10 10M285 17l-10 10" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></g>
+        <text x="280" y="242" text-anchor="middle" class="it" fill="#1F4FE0">these two still match</text>
+      </svg>
+    </div>
+    <p class="quote rv" style="margin-top:8px">Google trusts a name that <span>matches&nbsp;everywhere.</span></p>
+  </div>
+</section>
+
+<!-- SHORT ANSWER -->
+<section class="sec panel">
+  <div class="wrap">
+    <div class="t rv">
+      <span class="eye">The short answer</span>
+      <h2><span class="g">Lead with your name.</span> Keep the&nbsp;listing.</h2>
+      <p class="sub">You don't have to choose. Your Google name already has both. Here is what we&nbsp;recommend.</p>
+    </div>
+    <div class="mock fig rv" style="max-width:680px">
+      <div class="mhead"><span class="dots"><i></i><i></i><i></i></span>Name decision<span class="tag">Our recommendation</span></div>
+      <div class="seq">
+        <div class="chart-row"><span class="d">Website</span><span class="w">Lead with "Deepak Dugar, MD"<small>Use the practice name less often. Studio 3 can do&nbsp;this.</small></span><span class="st ok">Yes</span></div>
+        <div class="chart-row"><span class="d">Google</span><span class="w">Keep your Google listing name<small>It follows Google's own format for a doctor who is the face of a&nbsp;practice.</small></span><span class="st ok">Keep</span></div>
+        <div class="chart-row"><span class="d">Listings</span><span class="w">Leave Yelp and directories alone<small>Hold Studio 3's directory audit until the name is&nbsp;final.</small></span><span class="st mid">Hold</span></div>
+        <div class="chart-row"><span class="d">Logo</span><span class="w">Pause the new logo and the full find-and-replace<small>Only go further after you sign&nbsp;off.</small></span><span class="st mid">Pause</span></div>
+        <div class="chart-row"><span class="d">You</span><span class="w">Send us your exact LLC and DBA names<small>Your Google name has to match your real business&nbsp;name.</small></span><span class="st mid">This week</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHERE THEY ARE RIGHT -->
+<section class="sec">
+  <div class="wrap">
+    <div class="t rv">
+      <span class="eye">Fair is fair</span>
+      <h2><span class="g">Studio 3 got</span> two things&nbsp;right.</h2>
+      <p class="sub">Patients search for you by name. And the practice name was repeated in almost every page title and heading. Using your name first on the website is a good&nbsp;move.</p>
+    </div>
+    <div class="fig rv">
+      <div class="mock">
+        <div class="mhead"><span class="dots"><i></i><i></i><i></i></span>Google search<span class="tag">Checked Dec 7</span></div>
+        <div class="mbody seq">
+          <div class="ask">deepak dugar</div>
+          <div class="rec top" style="margin-top:16px"><span class="n">1</span><span class="who">scarlessnose.com<small>About 1,300 searches a month in the U.S.</small></span><span class="chip you">You're #1</span></div>
+          <div class="rec dim"><span class="n">&middot;</span><span class="who">"beverly hills rhinoplasty center"<small>Google shows other surgeons' pages first for this&nbsp;phrase</small></span><span class="chip src">Shared phrase</span></div>
+        </div>
+      </div>
+      <p class="note">Search volume and rankings from DataForSEO, December&nbsp;2026.</p>
+    </div>
+    <div class="stats rv">
+      <div><b>280 &rarr; 953</b><span>Words on your main Rhinoplasty page. Studio 3 has rebuilt it since&nbsp;November.</span></div>
+      <div><b>9 &rarr; 1</b><span>Thin country pages, now folded into one page for traveling&nbsp;patients.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- GOOGLE'S RULE -->
+<section class="sec rule">
+  <div class="wrap">
+    <div class="t rv">
+      <span class="eye">Google's own rule</span>
+      <h2><span class="g">Your Google name</span> already follows the&nbsp;rule.</h2>
+      <p class="sub">Google has a set format for a doctor who is the public face of a practice. Your listing uses it&nbsp;exactly.</p>
+    </div>
+    <div class="ill rv">
+      <svg viewBox="0 0 560 200" role="img" aria-label="Google's format is brand, colon, practitioner name. Your listing fills it in as Beverly Hills Rhinoplasty Center, colon, Deepak Dugar, MD.">
+        <text x="280" y="28" text-anchor="middle" class="it">Google's format</text>
+        <rect x="40" y="44" width="250" height="44" rx="10" fill="#F4F1EA" stroke="#0B1A2E" stroke-width="1.4"/>
+        <text x="165" y="71" text-anchor="middle" font-family="Bricolage Grotesque,Arial" font-weight="700" font-size="14" fill="#46526A">[brand or practice]</text>
+        <text x="300" y="73" text-anchor="middle" font-family="Bricolage Grotesque,Arial" font-weight="700" font-size="22" fill="#0B1A2E">:</text>
+        <rect x="310" y="44" width="210" height="44" rx="10" fill="#F4F1EA" stroke="#0B1A2E" stroke-width="1.4"/>
+        <text x="415" y="71" text-anchor="middle" font-family="Bricolage Grotesque,Arial" font-weight="700" font-size="14" fill="#46526A">[doctor's name]</text>
+        <path class="dw" pathLength="1" d="M165 92V120" stroke="#1F4FE0" stroke-width="1.8" fill="none"/>
+        <path class="dw" pathLength="1" d="M415 92V120" stroke="#1F4FE0" stroke-width="1.8" fill="none"/>
+        <g class="gem">
+          <rect x="40" y="124" width="250" height="48" rx="10" fill="#E7EDFC" stroke="#1F4FE0" stroke-width="1.6"/>
+          <text x="165" y="153" text-anchor="middle" font-family="Hanken Grotesk,Arial" font-weight="600" font-size="14.5" fill="#0B1A2E">Beverly Hills Rhinoplasty Center</text>
+          <text x="300" y="155" text-anchor="middle" font-family="Bricolage Grotesque,Arial" font-weight="700" font-size="22" fill="#0B1A2E">:</text>
+          <rect x="310" y="124" width="210" height="48" rx="10" fill="#E7EDFC" stroke="#1F4FE0" stroke-width="1.6"/>
+          <text x="415" y="153" text-anchor="middle" font-family="Hanken Grotesk,Arial" font-weight="600" font-size="14.5" fill="#0B1A2E">Deepak Dugar, MD</text>
+        </g>
+        <text x="280" y="196" text-anchor="middle" class="it" fill="#1F4FE0">your listing today</text>
+      </svg>
+    </div>
+    <div class="card rv">
+      <ul>
+        <li><span class="ck"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2.5 6.2l2.2 2.2 4.8-4.9" fill="none" stroke="#1F4FE0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Your listing is winning</b><span>Rated 4.9 from 190 Google reviews, and first on the map for "rhinoplasty beverly hills" in our November&nbsp;check.</span></div></li>
+        <li><span class="ck"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2.5 6.2l2.2 2.2 4.8-4.9" fill="none" stroke="#1F4FE0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Renaming it carries real risk</b><span>Google says a name change that doesn't meet its rebrand rules is treated as a new business. A new review or suspension could follow. That is a bad trade for a listing that's&nbsp;winning.</span></div></li>
+        <li><span class="ck"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2.5 6.2l2.2 2.2 4.8-4.9" fill="none" stroke="#1F4FE0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>The name must match your paperwork</b><span>Google wants the name you use on signs, stationery and your website. Your own website forms still name "Beverly Hills Rhinoplasty Center" in the privacy consent, so it may be your legal or DBA name. Let's&nbsp;confirm.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- MISMATCH -->
+<section class="sec panel">
+  <div class="wrap">
+    <div class="t rv">
+      <span class="eye">What we found today</span>
+      <h2><span class="g">Half renamed</span> is worse than&nbsp;either.</h2>
+      <p class="sub">The website change is mostly done. Everything else still uses the full name. So right now Google and AI see two different names for one&nbsp;practice.</p>
+    </div>
+    <div class="mock fig rv" style="max-width:680px">
+      <div class="mhead"><span class="dots"><i></i><i></i><i></i></span>Your name, place by place<span class="tag">Checked Dec 7</span></div>
+      <div class="seq">
+        <div class="chart-row"><span class="d">Google</span><span class="w">Business listing<small>Beverly Hills Rhinoplasty Center: Deepak Dugar,&nbsp;MD</small></span><span class="st ok">Full name</span></div>
+        <div class="chart-row"><span class="d">Yelp</span><span class="w">Yelp, Chamber of Commerce and others<small>Their web addresses still use the full&nbsp;name</small></span><span class="st ok">Full name</span></div>
+        <div class="chart-row"><span class="d">Forms</span><span class="w">Privacy consent on your contact forms<small>Names Beverly Hills Rhinoplasty&nbsp;Center</small></span><span class="st ok">Full name</span></div>
+        <div class="chart-row fix"><span class="d">Website</span><span class="w">Page titles, footer and hidden business code<small>Now say only "Deepak Dugar, MD"</small></span><span class="st bad">Changed</span></div>
+      </div>
+    </div>
+    <p class="note">The hidden business code is the part of your website that tells Google and AI who you are. Today it names you differently from your Google&nbsp;listing.</p>
+  </div>
+</section>
+
+<!-- ENTITY -->
+<section class="sec">
+  <div class="wrap">
+    <div class="t rv">
+      <span class="eye">Entity matching, in plain terms</span>
+      <h2><span class="g">AI builds one</span> ID card for&nbsp;you.</h2>
+      <p class="sub">Google and ChatGPT gather facts from your listing, your website and your directories. When the facts agree, they're sure it's you. When names differ, they're less sure, and less sure means named less&nbsp;often.</p>
+    </div>
+    <div class="ill rv">
+      <svg viewBox="0 0 560 230" role="img" aria-label="Facts flow from your Google listing, your website and your directories into one ID card that AI keeps about you. The card says rhinoplasty surgeon in Beverly Hills.">
+        <rect x="20" y="20" width="130" height="44" rx="10" fill="#fff" stroke="#0B1A2E" stroke-width="1.4"/><text x="85" y="47" text-anchor="middle" font-family="Hanken Grotesk,Arial" font-weight="600" font-size="13" fill="#0B1A2E">Google listing</text>
+        <rect x="20" y="93" width="130" height="44" rx="10" fill="#fff" stroke="#0B1A2E" stroke-width="1.4"/><text x="85" y="120" text-anchor="middle" font-family="Hanken Grotesk,Arial" font-weight="600" font-size="13" fill="#0B1A2E">Website</text>
+        <rect x="20" y="166" width="130" height="44" rx="10" fill="#fff" stroke="#0B1A2E" stroke-width="1.4"/><text x="85" y="193" text-anchor="middle" font-family="Hanken Grotesk,Arial" font-weight="600" font-size="13" fill="#0B1A2E">Directories</text>
+        <path class="flow" d="M150 42C230 42 250 100 318 108" fill="none" stroke="#1F4FE0" stroke-width="1.8"/>
+        <path class="flow" d="M150 115H318" fill="none" stroke="#1F4FE0" stroke-width="1.8"/>
+        <path class="flow" d="M150 188C230 188 250 130 318 122" fill="none" stroke="#1F4FE0" stroke-width="1.8"/>
+        <g class="gem">
+          <rect x="322" y="50" width="218" height="130" rx="16" fill="#E7EDFC" stroke="#1F4FE0" stroke-width="1.8"/>
+          <circle cx="362" cy="96" r="20" fill="#fff" stroke="#1F4FE0" stroke-width="1.4"/>
+          <circle cx="362" cy="90" r="6.5" fill="#1F4FE0"/><path d="M350 108c3-8 21-8 24 0" fill="#1F4FE0"/>
+          <text x="394" y="88" font-family="Bricolage Grotesque,Arial" font-weight="700" font-size="13" fill="#0B1A2E">Deepak Dugar, MD</text>
+          <text x="394" y="106" font-family="Hanken Grotesk,Arial" font-size="11.5" fill="#46526A">Rhinoplasty surgeon</text>
+          <text x="394" y="122" font-family="Hanken Grotesk,Arial" font-size="11.5" fill="#46526A">Beverly Hills, CA</text>
+          <path d="M340 146h180" stroke="#C9D6F7" stroke-width="1"/>
+          <text x="431" y="166" text-anchor="middle" font-family="Bricolage Grotesque,Arial" font-weight="700" font-size="10" letter-spacing="1" fill="#1F4FE0">AI'S ID CARD FOR YOU</text>
+        </g>
+      </svg>
+    </div>
+    <p class="quote rv">The word "rhinoplasty" in your name <span>tells AI what you&nbsp;do.</span></p>
+    <p class="sub t rv" style="margin-top:18px">If the name ever changes, every place has to change on the same day, and we'd add "rhinoplasty" back through your Google categories, services and website code. Done halfway, you lose that&nbsp;signal.</p>
+  </div>
+</section>
+
+<!-- BIGGER PROBLEM -->
+<section class="sec rule">
+  <div class="wrap">
+    <div class="t rv">
+      <span class="eye">The bigger problem</span>
+      <h2><span class="g">The name isn't</span> why traffic&nbsp;fell.</h2>
+      <p class="sub">After Google's May update, the searches where your site sits in Google's top three fell by about two thirds. They kept falling in the fall, after the September page&nbsp;edits.</p>
+    </div>
+    <div class="mock fig rv" style="max-width:720px">
+      <div class="mhead"><span class="dots"><i></i><i></i><i></i></span>Searches where your site is top 3 on Google<span class="tag">U.S., monthly</span></div>
+      <div class="mbody">
+        <svg id="trend" viewBox="0 0 640 260" role="img" aria-label="Searches where scarlessnose.com ranks in Google's top three: about 130 in fall 2025, a peak of 192 in May 2026, then down to 65 by November 2026."></svg>
+        <div class="legend" style="padding:6px 0 0;justify-content:center"><span><i style="background:#FF5A3C"></i>Top 3 spots on Google</span><span><i style="background:#ECE6D6"></i>Google's May core update</span></div>
+      </div>
+    </div>
+    <div class="stats rv">
+      <div><b class="c">192 &rarr; 65</b><span>Searches where you're in Google's top three, May to&nbsp;November</span></div>
+      <div><b class="c">2,251 &rarr; 833</b><span>Searches where Google shows your site at all, January to&nbsp;November</span></div>
+    </div>
+    <p class="note">DataForSEO monthly estimates for the U.S., September 2025 to November 2026. December is left off because it isn't over. Your own Search Console showed the same drop in our <a href="../nov12/" style="color:inherit">November 12&nbsp;review</a>.</p>
+  </div>
+</section>
+
+<!-- UNDER THE HOOD -->
+<section class="sec panel">
+  <div class="wrap">
+    <div class="t rv">
+      <span class="eye">Under the hood</span>
+      <h2><span class="g">The real fixes</span> are behind the&nbsp;scenes.</h2>
+      <p class="sub">We read the site's code, its sitemap and all 260 of its pages on December 7. These are the problems patients never see, but Google and AI&nbsp;do.</p>
+    </div>
+    <div class="mock fig rv" style="max-width:760px">
+      <div class="mhead"><span class="dots"><i></i><i></i><i></i></span>Website checkup<span class="tag">Dec 7, 2026</span></div>
+      <div>
+        <div class="chart-row"><span class="d">Critical</span><span class="w">Your own pages compete with each other<small>3 pages on bulbous nose. 13 on closed rhinoplasty. For "nose job Beverly Hills," Google shows a blog post, not your homepage. Google usually ranks one page per site per&nbsp;search.</small></span><span class="st bad">Merge</span></div>
+        <div class="chart-row"><span class="d">Critical</span><span class="w">Star ratings coded the wrong way<small>The homepage code calls the practice a "product" with its own 4.9 rating. Google doesn't allow a business to mark up its own reviews this way, and can treat it as misleading&nbsp;code.</small></span><span class="st bad">Remove</span></div>
+        <div class="chart-row"><span class="d">High</span><span class="w">153 of 260 pages say "updated" since November<small>The find-and-replace touched almost every page at once with no new content. It tells Google the whole site changed when it&nbsp;didn't.</small></span><span class="st bad">Stop</span></div>
+        <div class="chart-row"><span class="d">High</span><span class="w">Deleted posts send people to the homepage<small>Six old posts redirect to your homepage, and the sitemap still lists seven redirected pages. Google treats these as missing pages, not&nbsp;moves.</small></span><span class="st bad">Redirect</span></div>
+        <div class="chart-row"><span class="d">High</span><span class="w">Off-topic posts are still live<small>About 20 posts on lip filler, Botox and DIY beauty. "DIY lip plumper recipes" ranks #4 for "natural lip plumper." Those visitors don't book&nbsp;surgery.</small></span><span class="st bad">Retire</span></div>
+        <div class="chart-row"><span class="d">Medium</span><span class="w">Two phone numbers<small>Every page shows <span style="white-space:nowrap">(323) 207-1536</span>, Studio 3's tracking line. The hidden code says <span style="white-space:nowrap">(310) 276-1703</span>. Pick one for&nbsp;good.</small></span><span class="st bad">Pick one</span></div>
+        <div class="chart-row"><span class="d">Medium</span><span class="w">Your credentials are only half there<small>The code lists one of your two board certifications and links you to small directories like Hotfrog and CitySquares, not your strongest&nbsp;profiles.</small></span><span class="st bad">Fix</span></div>
+        <div class="chart-row"><span class="d">Medium</span><span class="w">You aren't marked as a physician<small>The code describes a business and its founder. It never says "this is a double board-certified surgeon." AI looks for that&nbsp;directly.</small></span><span class="st bad">Add</span></div>
+      </div>
+    </div>
+    <p class="note">Checked in a real browser on scarlessnose.com, plus its sitemap and code, on December 7,&nbsp;2026.</p>
+  </div>
+</section>
+
+<!-- CANNIBAL ILLUSTRATION -->
+<section class="sec">
+  <div class="wrap">
+    <div class="t rv">
+      <span class="eye">Competing pages, in plain terms</span>
+      <h2><span class="g">Three doors.</span> Google opens only&nbsp;one.</h2>
+      <p class="sub">When three of your pages answer the same question, Google picks one and often the weakest. Merge them into one strong page and it gets all the&nbsp;credit.</p>
+    </div>
+    <div class="ill rv">
+      <svg viewBox="0 0 560 220" role="img" aria-label="Three small pages about bulbous nose split Google's attention. Merged into one strong page, it gets all the credit.">
+        <g>
+          <rect x="30" y="40" width="70" height="90" rx="8" fill="#fff" stroke="#0B1A2E" stroke-width="1.4"/><path d="M42 60h46M42 70h36M42 80h42" stroke="#C4CAD4" stroke-width="2.4" stroke-linecap="round"/>
+          <rect x="110" y="40" width="70" height="90" rx="8" fill="#fff" stroke="#0B1A2E" stroke-width="1.4"/><path d="M122 60h46M122 70h36M122 80h42" stroke="#C4CAD4" stroke-width="2.4" stroke-linecap="round"/>
+          <rect x="190" y="40" width="70" height="90" rx="8" fill="#fff" stroke="#0B1A2E" stroke-width="1.4"/><path d="M202 60h46M202 70h36M202 80h42" stroke="#C4CAD4" stroke-width="2.4" stroke-linecap="round"/>
+          <text x="145" y="160" text-anchor="middle" class="it">three bulbous nose pages</text>
+        </g>
+        <path class="flow" d="M272 85H330" stroke="#1F4FE0" stroke-width="2" fill="none"/>
+        <path d="M326 78l9 7-9 7" fill="none" stroke="#1F4FE0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <g class="gem">
+          <rect x="360" y="20" width="150" height="130" rx="12" fill="#E7EDFC" stroke="#1F4FE0" stroke-width="1.8"/>
+          <path d="M378 46h100M378 58h80M378 70h110M378 82h90M378 94h104M378 106h70" stroke="#1F4FE0" stroke-width="2.4" stroke-linecap="round" opacity=".55"/>
+          <circle cx="492" cy="128" r="12" fill="#1F4FE0"/><path d="M486.5 128.3l3.6 3.6 6-6.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <text x="435" y="180" text-anchor="middle" class="it" fill="#1F4FE0">one page that wins</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- PLAN -->
+<section class="sec panel">
+  <div class="wrap">
+    <div class="t rv">
+      <span class="eye">What happens next</span>
+      <h2><span class="g">The plan,</span> and who owns&nbsp;it.</h2>
+      <p class="sub">Your Google listing and AI presence are ours. The website is Studio 3's. Each step names who does&nbsp;it.</p>
+    </div>
+    <div class="mock fig rv" style="max-width:760px">
+      <div class="mhead"><span class="dots"><i></i><i></i><i></i></span>Action plan<span class="tag">Starting this week</span></div>
+      <div class="seq">
+        <div class="chart-row"><span class="d">This week</span><span class="w">Send your LLC and DBA names. Pause the logo, listing rename and directory&nbsp;changes.<small>Owner: you and&nbsp;Maddie</small></span><span class="st mid">You</span></div>
+        <div class="chart-row"><span class="d">This week</span><span class="w">Pick one phone number and change it everywhere on the same&nbsp;day.<small>Owner: you, then all of&nbsp;us</small></span><span class="st mid">You</span></div>
+        <div class="chart-row"><span class="d">Next 2 weeks</span><span class="w">Fix the hidden code: one name with both versions listed, one phone, physician details, both boards, no product&nbsp;stars.<small>Owner: Studio 3, with our&nbsp;checklist</small></span><span class="st mid">Studio 3</span></div>
+        <div class="chart-row"><span class="d">Next 2 weeks</span><span class="w">Point removed posts to the closest real page, not the homepage. Clean the sitemap. Stop stamping pages "updated" without real&nbsp;changes.<small>Owner: Studio&nbsp;3</small></span><span class="st mid">Studio 3</span></div>
+        <div class="chart-row"><span class="d">By week 6</span><span class="w">Merge competing pages into one strong page per topic. Retire the off-topic beauty&nbsp;posts.<small>Owner: Studio 3, Dr. Dugar reviews each&nbsp;page</small></span><span class="st mid">Studio 3</span></div>
+        <div class="chart-row"><span class="d">Ongoing</span><span class="w">Keep your Google listing winning: posts, reviews, photos and rhinoplasty signals. Track how AI names you every&nbsp;month.<small>Owner: Local AI&nbsp;Registry</small></span><span class="st ok">Us</span></div>
+      </div>
+    </div>
+    <div class="qbox rv"><span class="q">?</span><span>One question for Studio 3: can you export the full site, content and code, if you ever need to move it? Get the answer in&nbsp;writing.</span></div>
+  </div>
+</section>
+
+<!-- CLOSE -->
+<section class="close">
+  <div class="wrap">
+    <div class="t rv">
+      <h2><span class="g">Keep the name.</span> Fix the&nbsp;foundation.</h2>
+      <p class="sub">Your Google listing is working. The website needs work under the hood, not a new name. We'll keep pushing on every piece we&nbsp;own.</p>
+      <div class="guar">
+        <span class="seal"><svg width="18" height="18" viewBox="0 0 12 12"><path d="M2.5 6.2l2.2 2.2 4.8-4.9" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <p>AI names your practice within 90 days, or our team keeps working for free until it&nbsp;does.<small>Our promise to every Local AI Registry&nbsp;client.</small></p>
+      </div>
+      <p class="sub" style="margin-top:34px">Happy to walk you and Maddie through this on a quick&nbsp;call.</p>
+      <div class="who2">
+        <div><span class="av">SL</span><span><b>Steve Lee</b><span>CEO and Founder &middot; <span style="white-space:nowrap">347&#8209;292&#8209;9294</span></span></span></div>
+      </div>
+      <details>
+        <summary>Where these numbers come from</summary>
+        <p>Website checks: scarlessnose.com, its sitemap (260 pages), robots file and page code, read in a real browser on December 7, 2026. Rankings and search volume: DataForSEO, U.S., monthly estimates from September 2025 to November 2026; modeled, not your own analytics. Google listing name and rating: live Google results for Los Angeles on December 7, 2026. Name rules: Google's "Guidelines for representing your business on Google," checked December 7, 2026. Studio 3's proposal: Taylor Martin's email of December 7, 2026. Earlier traffic data: your Search Console and Google Analytics, from our November 12 review.</p>
+        <p>AI is evolving every day, and Local AI Registry's dedicated local AI research team is always figuring out the best approach.</p>
+      </details>
+    </div>
+  </div>
+</section>
+</main>
+
+<script>
+{
+const months=['Sep','Oct','Nov','Dec','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov'];
+const top3=[131,132,137,146,162,172,169,174,192,176,139,96,81,66,65];
+const s=document.getElementById('trend'),W=640,H=260,L=40,R=16,T=20,B=40,max=200;
+const x=i=>L+i*(W-L-R)/(top3.length-1),y=v=>T+(1-v/max)*(H-T-B);
+let g='';
+[0,50,100,150,200].forEach(v=>{g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="rgba(11,26,46,.08)"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end" font-family="Hanken Grotesk,Arial" font-size="13" fill="#8C94A3">${v}</text>`});
+g+=`<rect x="${x(8)-6}" y="${T}" width="${x(9)-x(8)+12}" height="${H-T-B}" fill="#ECE6D6" opacity=".7" rx="4"/>`;
+months.forEach((m,i)=>{if(i%2===0||i===top3.length-1)g+=`<text x="${x(i)}" y="${H-B+18}" text-anchor="middle" font-family="Hanken Grotesk,Arial" font-size="13" fill="#8C94A3">${m}${i===0?" '25":i===4?" '26":''}</text>`});
+const d='M'+top3.map((v,i)=>x(i).toFixed(1)+','+y(v).toFixed(1)).join('L');
+g+=`<path class="ln" d="${d}" fill="none" stroke="#FF5A3C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`;
+g+=`<circle cx="${x(8)}" cy="${y(192)}" r="5" fill="#8C94A3"/><text x="${x(8)}" y="${y(192)-12}" text-anchor="middle" font-family="Bricolage Grotesque,Arial" font-weight="700" font-size="13" fill="#0B1A2E">192</text>`;
+g+=`<circle cx="${x(14)}" cy="${y(65)}" r="5.5" fill="#FF5A3C"/><text x="${x(14)-4}" y="${y(65)-12}" text-anchor="end" font-family="Bricolage Grotesque,Arial" font-weight="700" font-size="13" fill="#C2361A">65</text>`;
+s.innerHTML=g;const ln=s.querySelector('.ln');ln.style.setProperty('--len',ln.getTotalLength());
+document.documentElement.classList.add('js');
+const els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});els.forEach(e=>io.observe(e));}else els.forEach(e=>e.classList.add('in'));
+}
+</script>
+</body>
+</html>
