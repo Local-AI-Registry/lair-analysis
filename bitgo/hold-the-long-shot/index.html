@@ -227,6 +227,19 @@ body{overflow-x:hidden}
 .wdi{border:1px solid var(--line);border-radius:16px;padding:18px 20px}
 .wdi b{display:block;font-size:17px}.wdi span{display:block;font-size:15.5px;color:var(--muted);margin-top:4px}
 @media (max-width:760px){.wd,.wdlist{grid-template-columns:1fr}}
+.levers{display:grid;gap:14px}
+.lv{background:var(--cream);border:1px solid var(--line);border-radius:18px;padding:18px 22px}
+.lv.labs{background:var(--blue-soft);border:2px solid var(--blue)}
+.lvh{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:10px}
+.lvh b{font-size:18px}
+.lvv{font-family:var(--serif);font-size:32px;line-height:1;white-space:nowrap}
+.lvv small{font-family:var(--body);font-size:13px;color:var(--muted)}
+.lv .bt i{background:#5B6B8C}
+.lv.labs .bt i{background:var(--blue)}
+.lv.labs .lvv,.lv.labs b{color:var(--blue)}
+.lvn{display:flex;justify-content:space-between;gap:16px;margin-top:10px;font-size:15px;color:var(--muted)}
+.lvn em{font-style:normal;font-family:var(--mono);font-size:13px;color:var(--green);font-weight:500;white-space:nowrap}
+@media (max-width:600px){.lvn{flex-direction:column;gap:4px}.lvv{font-size:26px}}
 /* the one illustration */
 svg text{font-family:var(--body)}
 .curve{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.6s .4s ease-out forwards}
@@ -671,22 +684,51 @@ svg text{font-family:var(--body)}
   </div>
 </section>
 
-<!-- OPTIONS -->
+<!-- BIGGER LEVERS -->
 <section class="band paper">
   <div class="wrap">
     <div class="shead">
       <div>
-        <div class="eyebrow">If Labs has to give something</div>
-        <h2 class="h-lg" style="margin-top:10px">Options short of <em class="b">cutting it.</em></h2>
+        <div class="eyebrow">Where the real money is</div>
+        <h2 class="h-lg" style="margin-top:10px">Bigger levers <em class="b">than Labs.</em></h2>
       </div>
-      <p>Ways to show savings or discipline without losing the team or the live products.</p>
+      <p>Each of these initiatives moves more money than cutting Labs, and none of them points at a team or a person. All are sized from BitGo's own reported numbers.</p>
     </div>
-    <div class="opts">
-      <div class="opt best"><div class="l">A</div><div><b>Hold, with quarterly kill gates</b><span>One goal per project per quarter. Miss it and that project stops. The team stays.</span></div><div class="k">Recommended</div></div>
-      <div class="opt"><div class="l">B</div><div><b>Set a self-funding goal</b><span>Leadership sets a 2027 revenue target. Labs earns its budget.</span></div><div class="k">Accountable</div></div>
-      <div class="opt"><div class="l">C</div><div><b>Pause ad spend, keep people</b><span>Freeze paid tests for a quarter. Saves cash, keeps what is built.</span></div><div class="k">Quick savings</div></div>
-      <div class="opt"><div class="l">D</div><div><b>Narrow to one bet</b><span>Focus on the live product with the best traction. Pause the rest.</span></div><div class="k">Focused</div></div>
-      <div class="opt"><div class="l">E</div><div><b>Move Labs under Product</b><span>Fold Labs into Eugene's org. Less overhead, tighter roadmap fit.</span></div><div class="k">Lean</div></div>
+    <div class="levers">
+      <div class="lv">
+        <div class="lvh"><b>Share buyback program: pause the rest</b><span class="lvv">$25.3M <small>cash kept, one time</small></span></div>
+        <div class="bt"><i style="width:100.0%"></i></div>
+        <div class="lvn"><span>$25.3M is still authorized after $24.7M was spent in Q3.</span><em>36× Labs</em></div>
+      </div>
+      <div class="lv">
+        <div class="lvh"><b>General and admin spend (incl. IPO-era outside fees): trim 10%</b><span class="lvv">$7.8M <small>a year</small></span></div>
+        <div class="bt"><i style="width:30.8%"></i></div>
+        <div class="lvn"><span>G&A ran $19.4M in Q3. In 2025 it was driven by IPO-era professional, audit and accounting fees. The IPO is done.</span><em>11× Labs</em></div>
+      </div>
+      <div class="lv">
+        <div class="lvh"><b>Trading desk pricing: back to 20 bps</b><span class="lvv">$5.4M <small>a year</small></span></div>
+        <div class="bt"><i style="width:21.3%"></i></div>
+        <div class="lvn"><span>Margin fell from 32 to 15 bps. Management guided 20 to 25. Each 5 bps on Q3-level volume is about $5.4M a year.</span><em>8× Labs</em></div>
+      </div>
+      <div class="lv">
+        <div class="lvh"><b>Backfill hiring: hold 20 seats</b><span class="lvv">$3.7M <small>a year</small></span></div>
+        <div class="bt"><i style="width:14.6%"></i></div>
+        <div class="lvn"><span>At BitGo's ~$183K average cost per person. No one is laid off; seats just stay empty.</span><em>5× Labs</em></div>
+      </div>
+      <div class="lv">
+        <div class="lvh"><b>Large low-fee staking contract: reprice 1 point</b><span class="lvv">$2.7M <small>a year</small></span></div>
+        <div class="bt"><i style="width:10.7%"></i></div>
+        <div class="lvn"><span>Take rate fell from 16.1% to 5.9% after one large low-fee client. Each point is about $2.7M a year.</span><em>4× Labs</em></div>
+      </div>
+      <div class="lv labs">
+        <div class="lvh"><b>Cut BitGo Labs</b><span class="lvv">$0.7M <small>a year, before wind-down</small></span></div>
+        <div class="bt"><i style="width:2.8%"></i></div>
+        <div class="lvn"><span>Minus the cost of closing a live consumer product.</span></div>
+      </div>
+    </div>
+    <p class="cbig" style="margin-top:30px">Every lever above is bigger than Labs. <em class="b">Most are many times bigger.</em></p>
+    <div class="cnote">
+      <p><b>How these are sized.</b> Buyback: Q3 2026 results ($50M authorized, $24.7M used). G&amp;A: Q3 $19.4M × 4 × 10%. Trading margin: 5 bps on Q3 digital asset sales of $2.72B, × 4. Roles: 20 × ~$183K. Staking: 1% of Q3 staking revenue of $68.2M, × 4. These are estimates of scale, not forecasts. Margin and take-rate moves depend on clients accepting new pricing. The buyback is a cash decision, not an operating cost.</p>
     </div>
   </div>
 </section>
