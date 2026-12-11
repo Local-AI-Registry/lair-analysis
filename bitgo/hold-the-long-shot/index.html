@@ -168,6 +168,25 @@ body{overflow-x:hidden}
 .gkt{height:14px;background:var(--cream-2);border-radius:7px;overflow:hidden}
 .gkt i{display:block;height:100%;background:var(--blue);border-radius:7px;transform-origin:left;animation:bar 1.2s ease-out both}
 @media (max-width:700px){.gkstats{grid-template-columns:1fr 1fr}.gk{padding:20px}}
+.zoom{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:28px}
+.zl1{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px}
+.zl1 span{font-size:16px;font-weight:600}
+.zl1 b{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1}
+.stack{display:flex;height:64px;border-radius:12px;overflow:hidden;gap:2px;background:#fff}
+.stack i{position:relative;display:flex;align-items:center;padding:0 12px;overflow:hidden;font-style:normal}
+.stack i em{font-style:normal;font-size:14px;font-weight:600;color:#fff;white-space:nowrap}
+.s-comp{background:#5B6B8C}.s-ga{background:#8C9AB8}.s-int{background:#B9C3D8}.s-da{background:#D5DBE8}
+.s-int em,.s-da em{color:#33405C!important}
+.s-labs{background:var(--blue);min-width:6px;box-shadow:0 0 0 3px #FFE9A8 inset}
+.labsmark{position:absolute;right:0;top:0;bottom:0;width:4px;background:var(--blue);box-shadow:-2px 0 0 #FFE9A8}
+.legend{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:14px;font-size:14px;color:#33332F}
+.legend span{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.legend i{width:14px;height:14px;border-radius:4px;display:inline-block}
+.legend .lb i{background:#FFE9A8;border:2px solid var(--blue)}
+.legend .lb{color:var(--blue);font-weight:700}
+.callout{margin-top:16px;background:var(--blue-soft);border-radius:14px;padding:14px 18px;font-size:16px}
+.callout b{color:var(--blue)}
+@media (max-width:700px){.zoom{padding:18px}.stack{height:48px}.stack i em{display:none}.s-int em,.s-da em{display:none}.zl1 b{font-size:26px}}
 /* the one illustration */
 svg text{font-family:var(--body)}
 .curve{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.6s .4s ease-out forwards}
@@ -211,12 +230,55 @@ svg text{font-family:var(--body)}
   </div>
 </section>
 
+<!-- WHOLE BUDGET -->
+<section class="band">
+  <div class="wrap">
+    <div class="shead">
+      <div>
+        <div class="eyebrow">Chart 1 · BitGo's whole operating budget, Q3 2026</div>
+        <h2 class="h-lg" style="margin-top:10px">Find Labs in <em class="b">$56.6 million.</em></h2>
+      </div>
+      <p>Real reported numbers from BitGo's Q3 2026 results. Every dollar BitGo spent to run the company that quarter, with Labs' share marked in blue.</p>
+    </div>
+
+    <div class="zoom">
+      <div class="zl1"><span>Whole quarter: operating expenses</span><b>$56.6M</b></div>
+      <div class="stack">
+        <i class="s-comp" style="width:51.06%"><em>Pay and benefits · $28.9M</em><u class="labsmark" title="BitGo Labs"></u></i>
+        <i class="s-ga" style="width:34.28%"><em>General and admin · $19.4M</em></i>
+        <i class="s-int" style="width:9.72%"><em>Interest</em></i>
+        <i class="s-da" style="width:4.95%"><em>D&amp;A</em></i>
+      </div>
+      <div class="legend">
+        <span><i class="s-comp"></i>Pay and benefits $28.9M</span>
+        <span><i class="s-ga"></i>General and admin $19.4M</span>
+        <span><i class="s-int"></i>Interest $5.5M</span>
+        <span><i class="s-da"></i>Depreciation $2.8M</span>
+        <span class="lb"><i></i>BitGo Labs $0.17M</span>
+      </div>
+
+      <div class="zl1" style="margin-top:34px"><span>Zoom in: pay and benefits only</span><b>$28.9M</b></div>
+      <div class="stack">
+        <i class="s-comp" style="width:99.4%"><em>Everyone else at BitGo · $28.7M</em></i>
+        <i class="s-labs" style="width:0.6%"></i>
+      </div>
+      <div class="callout"><b>BitGo Labs: $0.17M a quarter.</b> 0.3% of the whole budget. 0.6% of pay. If Labs disappeared, the top bar would not visibly change.</div>
+    </div>
+
+    <div class="cnote">
+      <p><b>Source.</b> BitGo Q3 2026 results (quarter ended Sep 30, 2026): operating expenses excluding direct costs of $56.6M, made up of compensation and benefits $28.9M, general and administrative $19.4M, interest $5.5M, depreciation and amortization $2.8M. Labs = its ~$700K yearly cash comp ÷ 4.</p>
+      <p style="margin-top:8px"><b>Left out on purpose:</b> $2.8B of "direct costs," which is mostly the price of crypto BitGo buys to resell. It is pass-through trading cost, not money spent running the company. Full year 2025 for scale: pay $104.2M, general and admin $76.0M (BitGo 10-K).</p>
+      <p style="margin-top:8px"><b>What is not public:</b> BitGo does not report spend by team or department. That is why the team chart below estimates from headcount.</p>
+    </div>
+  </div>
+</section>
+
 <!-- CHART 1 -->
 <section class="band paper">
   <div class="wrap">
     <div class="shead">
       <div>
-        <div class="eyebrow">Chart 1 · Full teams under Mike, 631 people</div>
+        <div class="eyebrow">Chart 2 · Full teams under Mike, 631 people</div>
         <h2 class="h-lg" style="margin-top:10px">Labs is the <em class="b">smallest team.</em></h2>
       </div>
       <p>3 people out of 631. That is 0.5% of BitGo's headcount. Tied with Internal Audit for the smallest team reporting to Mike.</p>
@@ -256,7 +318,7 @@ svg text{font-family:var(--body)}
       </div>
       <p>Only a few teams under Mike exist to earn revenue directly. Labs is one of them, and the cheapest by far. That changes the question from "what does it cost" to "what does it return."</p>
     </div>
-    <div class="eyebrow" style="margin-bottom:14px">Chart 2 · Teams whose job is to earn revenue directly</div>
+    <div class="eyebrow" style="margin-bottom:14px">Chart 3 · Teams whose job is to earn revenue directly</div>
     <div class="chart">
         <div class="br"><span class="bn">Revenue</span><span class="bt"><i style="width:100.0%"></i></span><span class="bv">~$19.2M</span><span class="bh">105 people</span></div>
         <div class="br"><span class="bn">International regions</span><span class="bt"><i style="width:34.3%"></i></span><span class="bv">~$6.6M</span><span class="bh">36 people</span></div>
@@ -267,7 +329,7 @@ svg text{font-family:var(--body)}
       <div class="zl"><b>$0 direct revenue, by design</b><span>Engineering, Security, Legal, Compliance, Finance, Trust, Risk, People Ops, Operations, Internal Audit. These teams protect and enable revenue. Their job is not to sell.</span></div>
     </div>
     <p class="cbig">Of the teams that earn directly, <em class="b">Labs costs the least.</em></p>
-    <p class="cnote" style="margin-top:10px">Same cost estimate as Chart 1. International regions = the APAC, Europe and regional general manager teams inside BitGo International (36 of its 69 people). Its data science, people and recruiting teams are left out. Product drives revenue through the platform rather than selling directly.</p>
+    <p class="cnote" style="margin-top:10px">Same cost estimate as Chart 2. International regions = the APAC, Europe and regional general manager teams inside BitGo International (36 of its 69 people). Its data science, people and recruiting teams are left out. Product drives revenue through the platform rather than selling directly.</p>
     <div class="gk">
       <div class="eyebrow" style="margin-bottom:6px">Gokubu · first full month · November 2026</div>
       <h3 class="h-md">Real users, real spend, <em class="b">real subscribers.</em></h3>
