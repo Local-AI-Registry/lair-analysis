@@ -187,6 +187,17 @@ body{overflow-x:hidden}
 .callout{margin-top:16px;background:var(--blue-soft);border-radius:14px;padding:14px 18px;font-size:16px}
 .callout b{color:var(--blue)}
 @media (max-width:700px){.zoom{padding:18px}.stack{height:48px}.stack i em{display:none}.s-int em,.s-da em{display:none}.zl1 b{font-size:26px}}
+.dotbox{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:28px;margin-bottom:22px}
+.dothead{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:15px;color:var(--muted);margin-bottom:18px}
+.dothead b{font-family:var(--mono);font-size:13px;color:var(--ink);font-weight:500}
+.dots{display:grid;grid-template-columns:repeat(25,minmax(0,1fr));gap:8px}
+.dots i{aspect-ratio:1;border-radius:50%;background:#C8D0E0;display:block}
+.dots i.L{background:var(--blue);box-shadow:0 0 0 4px #FFE9A8,0 0 0 6px var(--blue)}
+.dotfoot{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:20px;font-size:15px}
+.dotfoot span{display:inline-flex;align-items:center;gap:8px}
+.dotfoot i{width:14px;height:14px;border-radius:50%;display:inline-block;background:#C8D0E0}
+.dotfoot .dl{color:var(--blue);font-weight:700}.dotfoot .dl i{background:var(--blue);box-shadow:0 0 0 3px #FFE9A8}
+@media (max-width:700px){.dotbox{padding:18px}.dots{grid-template-columns:repeat(13,minmax(0,1fr));gap:6px}}
 /* the one illustration */
 svg text{font-family:var(--body)}
 .curve{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.6s .4s ease-out forwards}
@@ -236,9 +247,15 @@ svg text{font-family:var(--body)}
     <div class="shead">
       <div>
         <div class="eyebrow">Chart 1 · BitGo's whole operating budget, Q3 2026</div>
-        <h2 class="h-lg" style="margin-top:10px">Find Labs in <em class="b">$56.6 million.</em></h2>
+        <h2 class="h-lg" style="margin-top:10px">Labs is <em class="b">one dot.</em></h2>
       </div>
-      <p>Real reported numbers from BitGo's Q3 2026 results. Every dollar BitGo spent to run the company that quarter, with Labs' share marked in blue.</p>
+      <p>BitGo spent $56.6M to run the company in Q3 2026, from its reported results. Split into Labs-sized pieces, that is 325 dots. Labs is one of them.</p>
+    </div>
+
+    <div class="dotbox">
+      <div class="dothead"><span>Each dot = $174K, what Labs costs in a quarter</span><b>325 dots = $56.6M</b></div>
+      <div class="dots" id="dots" aria-label="325 gray dots make up BitGo's quarterly operating budget. One blue dot is BitGo Labs."></div>
+      <div class="dotfoot"><span class="dl"><i></i>BitGo Labs: 1 dot</span><span class="dg"><i></i>Everything else BitGo spent to run the company: 324 dots</span></div>
     </div>
 
     <div class="zoom">
@@ -611,5 +628,8 @@ svg text{font-family:var(--body)}
   </div>
 </section>
 <footer><div class="wrap">BitGo Labs · Briefing for Eugene · Confidential</div></footer>
+<script>
+{const d=document.getElementById('dots');if(d){let h='';for(let i=0;i<325;i++)h+=i===201?'<i class="L" title="BitGo Labs"></i>':'<i></i>';d.innerHTML=h;}}
+</script>
 </body>
 </html>
