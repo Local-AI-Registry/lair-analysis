@@ -198,6 +198,35 @@ body{overflow-x:hidden}
 .dotfoot i{width:14px;height:14px;border-radius:50%;display:inline-block;background:#C8D0E0}
 .dotfoot .dl{color:var(--blue);font-weight:700}.dotfoot .dl i{background:var(--blue);box-shadow:0 0 0 3px #FFE9A8}
 @media (max-width:700px){.dotbox{padding:18px}.dots{grid-template-columns:repeat(13,minmax(0,1fr));gap:6px}}
+.case3 strong{color:#FFE9A8;font-weight:600}
+.dog{display:grid;grid-template-columns:1fr 70px 1fr;gap:0;align-items:center;background:#fff;color:var(--ink);border-radius:22px;padding:26px}
+.dogsrc{display:grid;gap:12px}
+.dbx{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--cream)}
+.dbx.me{border:2px solid var(--blue);background:var(--blue-soft)}
+.dbx .k,.dogdst .k{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.dbx.me .k{color:var(--blue)}
+.dbx b{display:block;font-size:17px;margin-top:2px}
+.dogarr{display:grid;gap:44px;justify-items:center}
+.dogarr span{width:46px;height:2px;background:var(--blue);position:relative}
+.dogarr span::after{content:"";position:absolute;right:-2px;top:-5px;border-left:9px solid var(--blue);border-top:6px solid transparent;border-bottom:6px solid transparent}
+.dogdst{background:var(--blue);color:#fff;border-radius:16px;padding:26px 22px;text-align:center}
+.dogdst .k{color:#C9D7FF}
+.dogdst b{display:block;font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.1;margin-top:6px}
+.dogdst small{display:block;margin-top:8px;font-size:14px;color:#DCE6FF}
+.dgrid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.dp{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px}
+.dp b{display:block;font-size:18px}
+.dp span{display:block;color:#DCE6FF;font-size:16px;margin-top:6px}
+.dogsay{margin-top:30px;font-family:var(--serif);font-size:clamp(26px,3.2vw,38px);line-height:1.15;color:#FFE9A8;text-align:center;max-width:28ch;margin-left:auto;margin-right:auto}
+@media (max-width:760px){.dog{grid-template-columns:1fr;padding:18px}.dogarr{grid-auto-flow:column;gap:60px;padding:14px 0}.dogarr span{width:2px;height:30px}.dogarr span::after{right:-5px;top:auto;bottom:-4px;border-left:6px solid transparent;border-right:6px solid transparent;border-top:9px solid var(--blue);border-bottom:0}.dgrid2{grid-template-columns:1fr}}
+.wd{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.wdn{background:var(--cream);border:1px solid var(--line);border-radius:20px;padding:22px}
+.wdn b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(44px,5vw,64px);line-height:1;color:var(--blue)}
+.wdn span{display:block;font-size:15.5px;margin-top:8px}
+.wdlist{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.wdi{border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.wdi b{display:block;font-size:17px}.wdi span{display:block;font-size:15.5px;color:var(--muted);margin-top:4px}
+@media (max-width:760px){.wd,.wdlist{grid-template-columns:1fr}}
 /* the one illustration */
 svg text{font-family:var(--body)}
 .curve{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.6s .4s ease-out forwards}
@@ -229,15 +258,114 @@ svg text{font-family:var(--body)}
       <div>
         <div class="eyebrow">BitGo Labs · 2027 planning</div>
         <h1 class="h-xl" style="margin-top:12px">Hold the <em class="y">long shot.</em></h1>
-        <p class="lede">The smallest team under Mike, and the cheapest one that earns revenue directly. Cutting it saves almost nothing.</p>
+        <p class="lede">Labs already earns revenue, it is the first customer of the API BitGo sells, and real consumers already use it. All for one dot of the budget.</p>
       </div>
       <div class="case3">
-        <div><b>01</b><span>It costs 0.3% of yearly operating spend.</span></div>
-        <div><b>02</b><span>It is not just a cost. It already earns revenue directly.</span></div>
-        <div><b>03</b><span>Of the teams that earn directly, it costs the least.</span></div>
+        <div><b>01</b><span><strong>It earns today.</strong> Small, but real, one month in.</span></div>
+        <div><b>02</b><span><strong>It dogfoods our API.</strong> Labs builds on BitGo exactly like a paying client.</span></div>
+        <div><b>03</b><span><strong>Shutting it down costs real money.</strong> Real consumers hold live cards.</span></div>
+        <div><b>+</b><span>And it costs 0.3% of the operating budget.</span></div>
       </div>
     </div>
 
+  </div>
+</section>
+
+<!-- NOT A COST CENTER -->
+<section class="band paper">
+  <div class="wrap">
+    <div class="shead">
+      <div>
+        <div class="eyebrow">Point 1 · It earns today</div>
+        <h2 class="h-lg" style="margin-top:10px">Labs is <em class="b">already earning.</em></h2>
+      </div>
+      <p>Only a few teams under Mike exist to earn revenue directly. Labs is one of them, and the cheapest by far. That changes the question from "what does it cost" to "what does it return."</p>
+    </div>
+    <div class="gk">
+      <div class="eyebrow" style="margin-bottom:6px">Gokubu · first full month · November 2026</div>
+      <h3 class="h-md">Real users, real spend, <em class="b">real subscribers.</em></h3>
+      <div class="gkstats">
+        <div><b>217</b><span>approved users</span></div>
+        <div><b>21</b><span>users made purchases</span></div>
+        <div><b>$2,764</b><span>card spend</span></div>
+        <div><b>9</b><span>paying subscribers at $10 a month</span></div>
+      </div>
+      <div class="gkbars">
+        <div class="gkb"><div class="gkl"><span>Path to break-even: buying users</span><b>21 of 77</b></div><div class="gkt"><i style="width:27.3%"></i></div></div>
+        <div class="gkb"><div class="gkl"><span>Path to break-even: revenue per user each month</span><b>$11 of $29</b></div><div class="gkt"><i style="width:37.9%"></i></div></div>
+      </div>
+      <p class="cnote" style="margin-top:14px">Product-level break-even from the Gokubu dashboard. Revenue of $125 in month one does not yet include the card interchange share, so it is understated.</p>
+    </div>
+    <div style="height:40px"></div>
+    <div class="eyebrow" style="margin-bottom:14px">Teams whose job is to earn revenue directly</div>
+    <div class="chart">
+        <div class="br"><span class="bn">Revenue</span><span class="bt"><i style="width:100.0%"></i></span><span class="bv">~$19.2M</span><span class="bh">105 people</span></div>
+        <div class="br"><span class="bn">International regions</span><span class="bt"><i style="width:34.3%"></i></span><span class="bv">~$6.6M</span><span class="bh">36 people</span></div>
+        <div class="br"><span class="bn">Global Markets</span><span class="bt"><i style="width:23.8%"></i></span><span class="bv">~$4.6M</span><span class="bh">25 people</span></div>
+        <div class="br labs"><span class="bn">BitGo Labs</span><span class="bt"><i style="width:2.9%"></i></span><span class="bv">$0.7M</span><span class="bh">3 people</span></div>
+    </div>
+    <div class="zero">
+      <div class="zl"><b>$0 direct revenue, by design</b><span>Engineering, Security, Legal, Compliance, Finance, Trust, Risk, People Ops, Operations, Internal Audit. These teams protect and enable revenue. Their job is not to sell.</span></div>
+    </div>
+    <p class="cbig">Of the teams that earn directly, <em class="b">Labs costs the least.</em></p>
+    <p class="cnote" style="margin-top:10px">Same cost estimate as the team chart. International regions = the APAC, Europe and regional general manager teams inside BitGo International (36 of its 69 people). Its data science, people and recruiting teams are left out. Product drives revenue through the platform rather than selling directly.</p>
+    <div class="honest">
+      <b>Be ready for this</b>
+      The revenue is small: $125 in Gokubu's first month, before interchange. If asked, say it plainly, then pivot: "It is month one. Nine people already pay a subscription, 21 are spending, and we are a third of the way to product break-even. Name another $700K line that earns at all."
+    </div>
+  </div>
+</section>
+
+<!-- DOGFOODING -->
+<section class="band blue">
+  <div class="wrap">
+    <div class="shead">
+      <div>
+        <div class="eyebrow">Point 2 · It dogfoods our API</div>
+        <h2 class="h-lg" style="margin-top:10px">Labs is BitGo's <em class="y">customer zero.</em></h2>
+      </div>
+      <p style="color:#DCE6FF">BitGo's core business is infrastructure that other companies build on. Labs builds on that same infrastructure, the same way a paying client does. No other team at BitGo does that.</p>
+    </div>
+    <div class="dog">
+      <div class="dogsrc">
+        <div class="dbx"><span class="k">Paying clients</span><b>Exchanges, fintechs, institutions</b></div>
+        <div class="dbx me"><span class="k">BitGo Labs</span><b>Gokubu, Velvet Rope</b></div>
+      </div>
+      <div class="dogarr" aria-hidden="true"><span></span><span></span></div>
+      <div class="dogdst"><span class="k">Same rails</span><b>BitGo API and infrastructure</b><small>wallets · custody · stablecoins</small></div>
+    </div>
+    <div class="dgrid2">
+      <div class="dp"><b>Rule one of every Labs project.</b><span>Each Labs product must run on BitGo infrastructure. It is one of the three tests an idea has to pass.</span></div>
+      <div class="dp"><b>Gaps show up here first.</b><span>Labs hits the API the way a client does. What is missing or confusing gets found by us, not by a client filing a ticket.</span></div>
+      <div class="dp"><b>The best sales demo we have.</b><span>"Three people shipped a consumer card app on our API." Gokubu is already an engineering case study and a Crypto-as-a-Service sales story.</span></div>
+      <div class="dp"><b>The AWS story.</b><span>Amazon's own store was AWS's first big customer. A platform proves itself with its own apps. Labs is that proof for BitGo.</span></div>
+    </div>
+    <p class="dogsay">"Cut Labs, and the only team using our API like a customer goes with it."</p>
+  </div>
+</section>
+
+<!-- WIND DOWN -->
+<section class="band paper">
+  <div class="wrap">
+    <div class="shead">
+      <div>
+        <div class="eyebrow">Point 3 · Shutting it down is not free</div>
+        <h2 class="h-lg" style="margin-top:10px">Real consumers are <em class="b">already on it.</em></h2>
+      </div>
+      <p>Gokubu is not a prototype. Retail customers have been approved, hold cards, spend money and pay a subscription. Cutting Labs means unwinding a live consumer product, and that work eats into the savings.</p>
+    </div>
+    <div class="wd">
+      <div class="wdn"><b>217</b><span>approved consumers who would be told the product is closing</span></div>
+      <div class="wdn"><b>21</b><span>people actively spending on a card that would be shut off</span></div>
+      <div class="wdn"><b>9</b><span>paying subscribers to cancel and refund</span></div>
+    </div>
+    <div class="wdlist">
+      <div class="wdi"><b>Customer notices and support.</b><span>Every account holder has to be told, helped through closing, and answered when they complain.</span></div>
+      <div class="wdi"><b>Card and partner unwind.</b><span>Card program and partner agreements have their own exit terms, timelines and costs.</span></div>
+      <div class="wdi"><b>Legal and compliance work.</b><span>Consumer disclosures, refunds, balance returns and record keeping all land on Legal and Compliance, during a layoff.</span></div>
+      <div class="wdi"><b>A public headline.</b><span>"BitGo shuts down consumer card months after launch," right after the Labs announcement, with real users posting about it.</span></div>
+    </div>
+    <p class="cbig" style="margin-top:30px">Cutting Labs does not save $700K. It saves <em class="b">$700K minus the cost of shutting down a live product.</em></p>
   </div>
 </section>
 
@@ -246,7 +374,7 @@ svg text{font-family:var(--body)}
   <div class="wrap">
     <div class="shead">
       <div>
-        <div class="eyebrow">Chart 1 · BitGo's whole operating budget, Q3 2026</div>
+        <div class="eyebrow">Point 4 · And it costs almost nothing</div>
         <h2 class="h-lg" style="margin-top:10px">Labs is <em class="b">one dot.</em></h2>
       </div>
       <p>BitGo spent $56.6M to run the company in Q3 2026, from its reported results. Split into Labs-sized pieces, that is 325 dots. Labs is one of them.</p>
@@ -295,7 +423,7 @@ svg text{font-family:var(--body)}
   <div class="wrap">
     <div class="shead">
       <div>
-        <div class="eyebrow">Chart 2 · Full teams under Mike, 631 people</div>
+        <div class="eyebrow">Full teams under Mike, 631 people</div>
         <h2 class="h-lg" style="margin-top:10px">Labs is the <em class="b">smallest team.</em></h2>
       </div>
       <p>3 people out of 631. That is 0.5% of BitGo's headcount. Tied with Internal Audit for the smallest team reporting to Mike.</p>
@@ -321,50 +449,6 @@ svg text{font-family:var(--body)}
     <div class="cnote">
       <p><b>How this is counted.</b> Every person in BitGo's org chart, rolled up to the leader under Mike they report into. Cost = people × ~$183K, BitGo's average (Q3 2026 comp and benefits of $28.9M × 4, over 631 people). Labs uses its actual cost.</p>
       <p style="margin-top:8px"><b>Not shown:</b> three leaders with no team under them (Brassica, VP of Operations, one consultant), 1 person each. Finance includes Investor Relations, Accounting and the Sr. VP of Finance.</p>
-    </div>
-  </div>
-</section>
-
-<!-- NOT A COST CENTER -->
-<section class="band paper">
-  <div class="wrap">
-    <div class="shead">
-      <div>
-        <div class="eyebrow">The big point</div>
-        <h2 class="h-lg" style="margin-top:10px">Labs is <em class="b">not a cost center.</em></h2>
-      </div>
-      <p>Only a few teams under Mike exist to earn revenue directly. Labs is one of them, and the cheapest by far. That changes the question from "what does it cost" to "what does it return."</p>
-    </div>
-    <div class="eyebrow" style="margin-bottom:14px">Chart 3 · Teams whose job is to earn revenue directly</div>
-    <div class="chart">
-        <div class="br"><span class="bn">Revenue</span><span class="bt"><i style="width:100.0%"></i></span><span class="bv">~$19.2M</span><span class="bh">105 people</span></div>
-        <div class="br"><span class="bn">International regions</span><span class="bt"><i style="width:34.3%"></i></span><span class="bv">~$6.6M</span><span class="bh">36 people</span></div>
-        <div class="br"><span class="bn">Global Markets</span><span class="bt"><i style="width:23.8%"></i></span><span class="bv">~$4.6M</span><span class="bh">25 people</span></div>
-        <div class="br labs"><span class="bn">BitGo Labs</span><span class="bt"><i style="width:2.9%"></i></span><span class="bv">$0.7M</span><span class="bh">3 people</span></div>
-    </div>
-    <div class="zero">
-      <div class="zl"><b>$0 direct revenue, by design</b><span>Engineering, Security, Legal, Compliance, Finance, Trust, Risk, People Ops, Operations, Internal Audit. These teams protect and enable revenue. Their job is not to sell.</span></div>
-    </div>
-    <p class="cbig">Of the teams that earn directly, <em class="b">Labs costs the least.</em></p>
-    <p class="cnote" style="margin-top:10px">Same cost estimate as Chart 2. International regions = the APAC, Europe and regional general manager teams inside BitGo International (36 of its 69 people). Its data science, people and recruiting teams are left out. Product drives revenue through the platform rather than selling directly.</p>
-    <div class="gk">
-      <div class="eyebrow" style="margin-bottom:6px">Gokubu · first full month · November 2026</div>
-      <h3 class="h-md">Real users, real spend, <em class="b">real subscribers.</em></h3>
-      <div class="gkstats">
-        <div><b>217</b><span>approved users</span></div>
-        <div><b>21</b><span>users made purchases</span></div>
-        <div><b>$2,764</b><span>card spend</span></div>
-        <div><b>9</b><span>paying subscribers at $10 a month</span></div>
-      </div>
-      <div class="gkbars">
-        <div class="gkb"><div class="gkl"><span>Path to break-even: buying users</span><b>21 of 77</b></div><div class="gkt"><i style="width:27.3%"></i></div></div>
-        <div class="gkb"><div class="gkl"><span>Path to break-even: revenue per user each month</span><b>$11 of $29</b></div><div class="gkt"><i style="width:37.9%"></i></div></div>
-      </div>
-      <p class="cnote" style="margin-top:14px">Product-level break-even from the Gokubu dashboard. Revenue of $125 in month one does not yet include the card interchange share, so it is understated.</p>
-    </div>
-    <div class="honest">
-      <b>Be ready for this</b>
-      The revenue is small: $125 in Gokubu's first month, before interchange. If asked, say it plainly, then pivot: "It is month one. Nine people already pay a subscription, 21 are spending, and we are a third of the way to product break-even. Name another $700K line that earns at all."
     </div>
   </div>
 </section>
@@ -425,16 +509,16 @@ svg text{font-family:var(--body)}
       <p style="color:#DCE6FF">Use these as the menu. The room prep below picks the right ones for each person.</p>
     </div>
     <div class="rlist">
-      <div class="ri"><div class="n">1</div><div><b>It earns. It is not just a cost.</b><span>Direct revenue in month one from two live products.</span></div></div>
-      <div class="ri"><div class="n">2</div><div><b>It costs almost nothing.</b><span>About $700K. 0.3% of spend. Three and a half days of Q3 loss.</span></div></div>
+      <div class="ri"><div class="n">1</div><div><b>It earns today.</b><span>Paying subscribers and card spend in month one. Small, and just started.</span></div></div>
+      <div class="ri"><div class="n">2</div><div><b>It dogfoods our API.</b><span>Customer zero for BitGo's rails. Gaps show up here before a client finds them.</span></div></div>
       <div class="ri"><div class="n">3</div><div><b>The market just heard about it.</b><span>We announced Labs publicly. Cutting it weeks later reads as retreat.</span></div></div>
       <div class="ri"><div class="n">4</div><div><b>It is our golden snitch.</b><span>Most moonshots miss. One hit outweighs years of cost.</span></div></div>
       <div class="ri"><div class="n">5</div><div><b>It ships faster than anyone.</b><span>Two launches before many core teams had scoped similar features.</span></div></div>
-      <div class="ri"><div class="n">6</div><div><b>It is customer zero for our rails.</b><span>Labs builds on BitGo like a client would. Gaps show up here first.</span></div></div>
+      <div class="ri"><div class="n">6</div><div><b>It costs almost nothing.</b><span>About $700K. 0.3% of spend. One dot of the budget.</span></div></div>
       <div class="ri"><div class="n">7</div><div><b>It already cuts its own losers.</b><span>Paid tests before code. Forever Bank failed and was shut down.</span></div></div>
       <div class="ri"><div class="n">8</div><div><b>It is the AI-lean model, live.</b><span>BitGo told investors AI makes us leaner. Three people, two launches.</span></div></div>
       <div class="ri"><div class="n">9</div><div><b>It feeds the line that is winning.</b><span>Labs products run on stablecoin rails, BitGo's fastest grower.</span></div></div>
-      <div class="ri"><div class="n">10</div><div><b>Culture, and shutdown cost.</b><span>Killing the lab signals a shrinking future. Winding down a live card is not free.</span></div></div>
+      <div class="ri"><div class="n">10</div><div><b>Shutdown has a real cost.</b><span>217 approved consumers, live cards, paying subscribers. Unwinding that is work and money.</span></div></div>
     </div>
   </div>
 </section>
@@ -571,6 +655,7 @@ svg text{font-family:var(--body)}
             <li>Every product is built on BitGo's regulated custody infrastructure.</li>
             <li>Demand tests collect only waitlist sign-ups. No money moves until a product clears review.</li>
             <li>Experiments are capped in size, so exposure stays small.</li>
+            <li>Cutting Labs now creates more compliance work, not less: closing live consumer accounts and cards.</li>
           </ul>
           <div class="give"><b>Give him</b>Compliance review as a required step in every gate, with the power to pause.</div>
         </div>
@@ -611,7 +696,7 @@ svg text{font-family:var(--body)}
   <div class="wrap">
     <div class="eyebrow">The ask</div>
     <h2 class="h-xl" style="margin-top:14px">Cut the losers.<br><em class="y">Hold the long shot.</em></h2>
-    <p class="lede">0.3% of spend. Already in market. Already earning. Keep it, gate it, and judge it in 2027.</p>
+    <p class="lede">Already earning. Already proving our API. Already serving real consumers. One dot of the budget. Keep it, gate it, and judge it in 2027.</p>
   </div>
 </section>
 
