@@ -240,6 +240,9 @@ body{overflow-x:hidden}
 .lvn{display:flex;justify-content:space-between;gap:16px;margin-top:10px;font-size:15px;color:var(--muted)}
 .lvn em{font-style:normal;font-family:var(--mono);font-size:13px;color:var(--green);font-weight:500;white-space:nowrap}
 @media (max-width:600px){.lvn{flex-direction:column;gap:4px}.lvv{font-size:26px}}
+.aibox{display:grid;grid-template-columns:1fr 1.3fr;gap:28px;background:var(--blue-soft);border-radius:22px;padding:26px 28px;margin-bottom:22px}
+.aib p{font-size:16.5px}
+@media (max-width:760px){.aibox{grid-template-columns:1fr;padding:20px}}
 /* the one illustration */
 svg text{font-family:var(--body)}
 .curve{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.6s .4s ease-out forwards}
@@ -694,6 +697,14 @@ svg text{font-family:var(--body)}
       </div>
       <p>Each of these initiatives moves more money than cutting Labs, and none of them points at a team or a person. All are sized from BitGo's own reported numbers.</p>
     </div>
+    <div class="aibox">
+      <div class="aik"><span class="eyebrow">The biggest structural lever</span><h3 class="h-md" style="margin-top:6px">Engineering is <em class="b">38% of BitGo.</em></h3></div>
+      <div class="aib">
+        <p>241 of 631 people, about $44M a year. BitGo already told investors it is using AI across engineering to do more with less. The fastest savings come from sizing engineering to what AI coding tools now make possible.</p>
+        <p style="margin-top:10px"><b>Labs is the working proof:</b> three people, product leads who write code with AI, two products shipped. Keep the model. Spread it.</p>
+        <p class="cnote" style="margin-top:12px">Which roles change should follow output and AI tool adoption data, which Engineering can pull. It should not be a guess from an org chart.</p>
+      </div>
+    </div>
     <div class="levers">
       <div class="lv">
         <div class="lvh"><b>Share buyback program: pause the rest</b><span class="lvv">$25.3M <small>cash kept, one time</small></span></div>
@@ -709,6 +720,11 @@ svg text{font-family:var(--body)}
         <div class="lvh"><b>Trading desk pricing: back to 20 bps</b><span class="lvv">$5.4M <small>a year</small></span></div>
         <div class="bt"><i style="width:21.3%"></i></div>
         <div class="lvn"><span>Margin fell from 32 to 15 bps. Management guided 20 to 25. Each 5 bps on Q3-level volume is about $5.4M a year.</span><em>8× Labs</em></div>
+      </div>
+      <div class="lv">
+        <div class="lvh"><b>Engineering, AI-first: 10% fewer roles as AI coding tools roll out</b><span class="lvv">$4.4M <small>a year</small></span></div>
+        <div class="bt"><i style="width:17.4%"></i></div>
+        <div class="lvn"><span>Engineering is 241 of 631 people, about $44M a year. 24 fewer roles, through AI tooling, attrition and backfill holds.</span><em>6× Labs</em></div>
       </div>
       <div class="lv">
         <div class="lvh"><b>Backfill hiring: hold 20 seats</b><span class="lvv">$3.7M <small>a year</small></span></div>
@@ -728,7 +744,7 @@ svg text{font-family:var(--body)}
     </div>
     <p class="cbig" style="margin-top:30px">Every lever above is bigger than Labs. <em class="b">Most are many times bigger.</em></p>
     <div class="cnote">
-      <p><b>How these are sized.</b> Buyback: Q3 2026 results ($50M authorized, $24.7M used). G&amp;A: Q3 $19.4M × 4 × 10%. Trading margin: 5 bps on Q3 digital asset sales of $2.72B, × 4. Roles: 20 × ~$183K. Staking: 1% of Q3 staking revenue of $68.2M, × 4. These are estimates of scale, not forecasts. Margin and take-rate moves depend on clients accepting new pricing. The buyback is a cash decision, not an operating cost.</p>
+      <p><b>How these are sized.</b> Buyback: Q3 2026 results ($50M authorized, $24.7M used). G&amp;A: Q3 $19.4M × 4 × 10%. Trading margin: 5 bps on Q3 digital asset sales of $2.72B, × 4. Roles: 20 × ~$183K. Engineering: 24 roles (10% of 241, from the HR org chart) × ~$183K. Staking: 1% of Q3 staking revenue of $68.2M, × 4. These are estimates of scale, not forecasts. Margin and take-rate moves depend on clients accepting new pricing. The buyback is a cash decision, not an operating cost.</p>
     </div>
   </div>
 </section>
