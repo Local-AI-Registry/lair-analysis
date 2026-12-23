@@ -10,11 +10,11 @@ body{margin:0;background:#F4F1EA}
 a{color:#1F4FE0}a:hover{color:#0B1A2E}
 h1,h2,h3{text-wrap:balance}p,li,td{text-wrap:pretty}
 .sec{view-timeline:--sec block}
-.rise{animation:rise .6s cubic-bezier(.2,.7,.2,1) both;animation-timeline:--sec;animation-range:entry 5% cover 30%}
-.grow{transform-origin:left center;animation:grow .9s cubic-bezier(.2,.7,.2,1) both;animation-timeline:--sec;animation-range:entry 20% cover 45%}
-.growy{transform-origin:top center;animation:growy 1s cubic-bezier(.2,.7,.2,1) both;animation-timeline:--sec;animation-range:entry 10% cover 60%}
-.draw{stroke-dasharray:1;animation:draw 1.2s cubic-bezier(.2,.7,.2,1) both;animation-timeline:--sec;animation-range:entry 10% cover 40%}
-.pop{transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.2,.7,.2,1) both;animation-timeline:--sec;animation-range:entry 25% cover 45%}
+.rise{animation:rise .6s cubic-bezier(.2,.7,.2,1) both;animation-timeline:--sec;animation-range:entry 0% entry 70%}
+.grow{transform-origin:left center;animation:grow .9s cubic-bezier(.2,.7,.2,1) both;animation-timeline:--sec;animation-range:entry 0% entry 70%}
+.growy{transform-origin:top center;animation:growy 1s cubic-bezier(.2,.7,.2,1) both;animation-timeline:--sec;animation-range:entry 0% entry 70%}
+.draw{stroke-dasharray:1;animation:draw 1.2s cubic-bezier(.2,.7,.2,1) both;animation-timeline:--sec;animation-range:entry 0% entry 70%}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.2,.7,.2,1) both;animation-timeline:--sec;animation-range:entry 0% entry 70%}
 .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 6s ease-out infinite}
 @keyframes rise{from{opacity:0;transform:translateY(28px)}}
 @keyframes grow{from{transform:scaleX(0)}}
